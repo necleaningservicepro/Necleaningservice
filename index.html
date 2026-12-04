@@ -130,6 +130,15 @@
   .add-price { font-family:'Playfair Display',serif; font-size:1.1rem; color:var(--gold); font-weight:700; white-space:nowrap; }
   .additional-from { font-size:0.78rem; font-style:italic; color:var(--gray-mid); margin-top:8px; padding-left:22px; }
 
+
+  /* NEW: add-on groups, times, radios */
+  .add-group-title { font-family:'Playfair Display',serif; font-weight:700; font-size:1rem; color:var(--navy); margin:26px 0 4px; padding-bottom:6px; border-bottom:1px solid var(--border); }
+  .add-group-note { font-size:0.76rem; font-style:italic; color:var(--gray-mid); margin:6px 0 10px; line-height:1.6; }
+  .add-time { font-size:0.75rem; font-weight:400; color:var(--gray-mid); }
+  .form-group label.radio-opt { display:flex; align-items:flex-start; gap:10px; text-transform:none; letter-spacing:0; font-weight:500; font-size:0.85rem; color:var(--gray-dark); cursor:pointer; line-height:1.5; }
+  .form-group label.radio-opt input { width:auto; padding:0; margin-top:3px; -webkit-appearance:radio; appearance:auto; accent-color:#B8965A; flex-shrink:0; }
+  .form-group label.radio-opt span { font-weight:400; color:var(--gray-mid); font-size:0.78rem; }
+
   /* FORM */
   .form-block { background:var(--white); padding:48px; margin-bottom:2px; }
   .form-section-title { font-family:'Playfair Display',serif; font-size:1rem; font-weight:700; color:var(--navy); margin-bottom:24px; padding-bottom:10px; border-bottom:1px solid var(--border); }
@@ -237,7 +246,7 @@
     <div class="about-grid">
       <div class="about-text">
         <p class="section-label">About Me</p>
-        <h2 class="section-title" style="display:flex;align-items:center;gap:14px;flex-wrap:nowrap;white-space:nowrap;">Sandra Flórez<img src="data:image/jpeg;base64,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" alt="Sandra Flórez" style="width:58px;height:58px;object-fit:cover;border-radius:50%;border:2px solid #1B2A4A;flex-shrink:0;"/></h2>
+        <h2 class="section-title" style="display:flex;align-items:center;gap:14px;flex-wrap:nowrap;white-space:nowrap;">Sandra Flórez<img src="data:image/jpeg;base64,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" alt="Sandra Flórez" style="width:58px;height:58px;object-fit:cover;border-radius:50%;border:2px solid #1B2A4A;flex-shrink:0;"/></h2>
         <div class="divider"></div>
         <p>Sandra Flórez is an experienced cleaning professional with over a decade of industry expertise. Her commitment to excellence and attention to detail has established her as a trusted reference in the care of high-standard spaces throughout Manhattan.</p>
         <p>With a long-standing career in New York's professional cleaning industry, Sandra is a recognized expert in the meticulous care of luxury properties. She has provided top-tier cleaning services in prestigious Manhattan hotels, exclusive residences across the city, and premium wellness spaces, including the iconic Fekkai salon at The Mark Hotel.</p>
@@ -270,8 +279,9 @@
         <p class="service-desc">Complete maintenance of all common areas and general organization of the property.</p>
         <div class="service-note">This is not a rushed clean. Standard Pro is professional care with attention to every detail — where each surface, each corner, and each space receives a meticulous, systematic treatment. We apply certified, high-quality products, formulated specifically for each type of surface and material, delivering superior results you will feel from the very first visit.</div>
         <ul class="service-list">
-          <li>Detailed cleaning of bathrooms</li>
+          <li>Detailed cleaning of bathrooms <em style="font-size:0.82em;color:var(--gray-mid);">(cabinets and mirror cabinets on the outside only)</em></li>
           <li>Cleaning and organization of kitchen <em style="font-size:0.82em;color:var(--gray-mid);">(external cleaning of appliances only)</em></li>
+          <li>Dishwasher loading and unloading <em style="font-size:0.82em;color:var(--gray-mid);">(hand-washing dishes available as an add-on)</em></li>
           <li>Organization and cleaning of bedrooms</li>
           <li>Organization and cleaning of living room and dining room</li>
           <li>Dusting of all surfaces and baseboards</li>
@@ -294,16 +304,16 @@
         <div class="service-title">Additional Deep Cleaning Services</div>
         <p class="service-desc">Complement your standard cleaning with targeted deep-cleaning services, tailored to your home's specific needs.</p>
         <ul class="service-list">
-          <li>Deep cleaning inside oven</li>
+          <li>Interior windows</li>
+          <li>Hand-washing dishes</li>
           <li>Deep cleaning inside refrigerator</li>
+          <li>Deep cleaning inside oven</li>
           <li>Deep cleaning of kitchen drawers, cabinets and shelving</li>
-          <li>Laundry and clothes folding</li>
-          <li>Interior cleaning of window glass and frames</li>
           <li>Deep bathroom cleaning</li>
-          <li>Deep bedroom cleaning</li>
-          <li>Post-construction or renovation cleaning</li>
+          <li>Deep bedroom cleaning and organization</li>
+          <li>Laundry folding and organizing</li>
         </ul>
-        <div class="service-price">Starting at $35</div>
+        <div class="service-price">Starting at $20</div>
         <a href="#pricing" class="service-btn" onclick="openTab('adicionales')">Add a Deep Cleaning Service</a>
       </div>
 
@@ -315,15 +325,16 @@
           <rect x="66" y="42" width="16" height="14" rx="2" stroke="#B8965A" stroke-width="1.5" fill="none"/>
         </svg>
         <div class="service-icon">🏠</div>
-        <div class="service-title">Move-In &amp; Move-Out</div>
+        <div class="service-title">Move-In, Move-Out &amp; Special Occasions</div>
         <p class="service-desc">360° deep cleaning for vacant properties before or after a move. Includes complete internal cleaning of all drawers, closets, refrigerator, oven, and all appliances — inside and out.</p>
         <ul class="service-list">
           <li>Empty apartments and homes</li>
           <li>Property preparation for rental or sale</li>
-          <li>Removal of dust, residue, and post-construction debris</li>
+          <li>Post-construction or renovation cleaning</li>
+          <li>Cleaning before or after parties and events</li>
         </ul>
-        <div class="service-price">Starting at $150</div>
-        <a href="#pricing" class="service-btn" onclick="openTab('moveinout')">Select Move-In / Move-Out</a>
+        <div class="service-price">Custom quote</div>
+        <a href="#pricing" class="service-btn" onclick="openTab('moveinout')">Request a Quote</a>
       </div>
 
     </div>
@@ -342,63 +353,89 @@
 
     <div class="pricing-tabs">
       <button class="tab-btn active" onclick="showTab('standard',this)">Standard Cleaning</button>
-      <button class="tab-btn" onclick="showTab('moveinout',this)">Move-In / Move-Out</button>
-      <button class="tab-btn" onclick="showTab('adicionales',this)">Additional Services</button>
+      <button class="tab-btn" onclick="showTab('adicionales',this)">Deep Cleaning Add-ons</button>
+      <button class="tab-btn" onclick="showTab('moveinout',this)">Special Occasions</button>
     </div>
 
     <div class="pricing-table active" id="tab-standard">
       <div class="pricing-note">Standard Pro is not a rushed clean. Professional care with attention to every detail — certified, high-quality products selected for each surface and material.</div>
-      <div class="price-row" onclick="toggleCheck(this)"><div class="price-check"></div><div class="price-info"><div class="price-type">Studio / Apartment · 1 Bedroom · 1 Bathroom</div><div class="price-sqft">350 – 500 sq ft</div></div><div class="price-amt">$90</div></div>
-      <div class="price-row" onclick="toggleCheck(this)"><div class="price-check"></div><div class="price-info"><div class="price-type">2 Bedrooms · 1 Bath / 2 Baths · 1 Bedroom</div><div class="price-sqft">500 – 750 sq ft</div></div><div class="price-amt">$120</div></div>
-      <div class="price-row" onclick="toggleCheck(this)"><div class="price-check"></div><div class="price-info"><div class="price-type">2 Bedrooms · 2 Bathrooms</div><div class="price-sqft">750 – 1,000 sq ft</div></div><div class="price-amt">$150</div></div>
-      <div class="price-row" onclick="toggleCheck(this)"><div class="price-check"></div><div class="price-info"><div class="price-type">3 Bedrooms · 1 Bathroom</div><div class="price-sqft">750 – 1,000 sq ft</div></div><div class="price-amt">$150</div></div>
-      <div class="price-row" onclick="toggleCheck(this)"><div class="price-check"></div><div class="price-info"><div class="price-type">3 Bedrooms · 2 Bathrooms</div><div class="price-sqft">1,000 – 1,250 sq ft</div></div><div class="price-amt">$180</div></div>
-      <div class="price-row" onclick="toggleCheck(this)"><div class="price-check"></div><div class="price-info"><div class="price-type">3 Bedrooms · 3 Bathrooms</div><div class="price-sqft">1,000 – 1,250 sq ft</div></div><div class="price-amt">$210</div></div>
-      <div class="price-row" onclick="toggleCheck(this)"><div class="price-check"></div><div class="price-info"><div class="price-type">4 Bedrooms · 1 Bathroom</div><div class="price-sqft">1,000 – 1,250 sq ft</div></div><div class="price-amt">$210</div></div>
-      <div class="price-row" onclick="toggleCheck(this)"><div class="price-check"></div><div class="price-info"><div class="price-type">4 Bedrooms · 2 Bathrooms</div><div class="price-sqft">1,250 – 1,500 sq ft</div></div><div class="price-amt">$240</div></div>
-      <div class="price-row" onclick="toggleCheck(this)"><div class="price-check"></div><div class="price-info"><div class="price-type">4 Bedrooms · 3 Bathrooms</div><div class="price-sqft">1,500 – 1,750 sq ft</div></div><div class="price-amt">$270</div></div>
-      <div class="price-row" onclick="toggleCheck(this)"><div class="price-check"></div><div class="price-info"><div class="price-type">4 Bedrooms · 4 Bathrooms</div><div class="price-sqft">1,750 – 2,000 sq ft</div></div><div class="price-amt">$300</div></div>
-      <div class="price-row" onclick="toggleCheck(this)"><div class="price-check"></div><div class="price-info"><div class="price-type">5 Bedrooms · 2 Bathrooms</div><div class="price-sqft">1,750 – 2,000 sq ft</div></div><div class="price-amt">$300</div></div>
-      <div class="price-row" onclick="toggleCheck(this)"><div class="price-check"></div><div class="price-info"><div class="price-type">5 Bedrooms · 3 Bathrooms</div><div class="price-sqft">2,000 – 2,500 sq ft</div></div><div class="price-amt">$350</div></div>
-      <div class="price-row" onclick="toggleCheck(this)"><div class="price-check"></div><div class="price-info"><div class="price-type">5 Bedrooms · 4 Bathrooms</div><div class="price-sqft">2,000 – 2,500 sq ft</div></div><div class="price-amt">$400</div></div>
-      <div class="price-row" onclick="toggleCheck(this)"><div class="price-check"></div><div class="price-info"><div class="price-type">5 Bedrooms · 5 Bathrooms</div><div class="price-sqft">2,500 – 3,000 sq ft</div></div><div class="price-amt">$450</div></div>
+      <div class="price-row" onclick="toggleCheck(this)"><div class="price-check"></div><div class="price-info"><div class="price-type">Studio Mini</div><div class="price-sqft">250 – 474 sq ft</div></div><div class="price-amt">$90</div></div>
+      <div class="price-row" onclick="toggleCheck(this)"><div class="price-check"></div><div class="price-info"><div class="price-type">1 Bedroom · 1 Bathroom</div><div class="price-sqft">475 – 700 sq ft</div></div><div class="price-amt">$100</div></div>
+      <div class="price-row" onclick="toggleCheck(this)"><div class="price-check"></div><div class="price-info"><div class="price-type">2 Bedrooms · 1 Bathroom / 1 Bedroom · 2 Bathrooms</div><div class="price-sqft">700 – 850 sq ft</div></div><div class="price-amt">$130</div></div>
+      <div class="price-row" onclick="toggleCheck(this)"><div class="price-check"></div><div class="price-info"><div class="price-type">2 Bedrooms · 2 Bathrooms / 3 Bedrooms · 1 Bathroom</div><div class="price-sqft">850 – 1,000 sq ft</div></div><div class="price-amt">$165</div></div>
+      <div class="price-row" onclick="toggleCheck(this)"><div class="price-check"></div><div class="price-info"><div class="price-type">3 Bedrooms · 2 Bathrooms</div><div class="price-sqft">1,000 – 1,250 sq ft</div></div><div class="price-amt">$200</div></div>
+      <div class="price-row" onclick="toggleCheck(this)"><div class="price-check"></div><div class="price-info"><div class="price-type">3 Bedrooms · 3 Bathrooms / 4 Bedrooms · 1 Bathroom</div><div class="price-sqft">1,000 – 1,250 sq ft</div></div><div class="price-amt">$230</div></div>
+      <div class="price-row" onclick="toggleCheck(this)"><div class="price-check"></div><div class="price-info"><div class="price-type">4 Bedrooms · 2 Bathrooms</div><div class="price-sqft">1,250 – 1,500 sq ft</div></div><div class="price-amt">$265</div></div>
+      <div class="price-row" onclick="toggleCheck(this)"><div class="price-check"></div><div class="price-info"><div class="price-type">4 Bedrooms · 3 Bathrooms</div><div class="price-sqft">1,500 – 1,750 sq ft</div></div><div class="price-amt">$300</div></div>
+      <div class="price-row" onclick="toggleCheck(this)"><div class="price-check"></div><div class="price-info"><div class="price-type">4 Bedrooms · 4 Bathrooms / 5 Bedrooms · 2 Bathrooms</div><div class="price-sqft">1,750 – 2,000 sq ft</div></div><div class="price-amt">$330</div></div>
+      <div class="price-row" onclick="toggleCheck(this)"><div class="price-check"></div><div class="price-info"><div class="price-type">5 Bedrooms · 3 Bathrooms</div><div class="price-sqft">2,000 – 2,500 sq ft</div></div><div class="price-amt">$385</div></div>
+      <div class="price-row" onclick="toggleCheck(this)"><div class="price-check"></div><div class="price-info"><div class="price-type">5 Bedrooms · 4 Bathrooms</div><div class="price-sqft">2,000 – 2,500 sq ft</div></div><div class="price-amt">$440</div></div>
+      <div class="price-row" onclick="toggleCheck(this)"><div class="price-check"></div><div class="price-info"><div class="price-type">5 Bedrooms · 5 Bathrooms</div><div class="price-sqft">2,500 – 3,000 sq ft</div></div><div class="price-amt">$495</div></div>
+      <p class="additional-from">* Includes loading and unloading your dishwasher. Bathroom cabinets and mirror cabinets are cleaned on the outside only (inside available as an add-on). Interior windows are an add-on.</p>
       <div class="pricing-footer">If your home's size or description is not listed in this table, please send us the detailed information about your property through our chat. We will provide you with a <strong>completely free quote</strong>.<br><br><a href="#contact">💬 Message us on Keeper Chat</a></div>
     </div>
 
     <div class="pricing-table" id="tab-moveinout">
-      <div class="moveinout-desc"><strong>Vacant property · 360° Deep Cleaning</strong><br>Includes inside refrigerator, oven, drawers, cabinets, closets, and an exhaustive deep cleaning throughout all areas — inside and outside of all appliances.</div>
-      <div class="price-row" onclick="toggleCheck(this)"><div class="price-check"></div><div class="price-info"><div class="price-type">Studio / Apartment · 1 Bedroom · 1 Bathroom</div><div class="price-sqft">350 – 500 sq ft</div></div><div class="price-amt">$150</div></div>
-      <div class="price-row" onclick="toggleCheck(this)"><div class="price-check"></div><div class="price-info"><div class="price-type">2 Bedrooms · 1 Bath / 2 Baths · 1 Bedroom</div><div class="price-sqft">500 – 750 sq ft</div></div><div class="price-amt">$180</div></div>
-      <div class="price-row" onclick="toggleCheck(this)"><div class="price-check"></div><div class="price-info"><div class="price-type">2 Bedrooms · 2 Bathrooms</div><div class="price-sqft">750 – 1,000 sq ft</div></div><div class="price-amt">$210</div></div>
-      <div class="price-row" onclick="toggleCheck(this)"><div class="price-check"></div><div class="price-info"><div class="price-type">3 Bedrooms · 1 Bathroom</div><div class="price-sqft">750 – 1,000 sq ft</div></div><div class="price-amt">$210</div></div>
-      <div class="price-row" onclick="toggleCheck(this)"><div class="price-check"></div><div class="price-info"><div class="price-type">3 Bedrooms · 2 Bathrooms</div><div class="price-sqft">1,000 – 1,250 sq ft</div></div><div class="price-amt">$240</div></div>
-      <div class="price-row" onclick="toggleCheck(this)"><div class="price-check"></div><div class="price-info"><div class="price-type">3 Bedrooms · 3 Bathrooms</div><div class="price-sqft">1,000 – 1,250 sq ft</div></div><div class="price-amt">$270</div></div>
-      <div class="price-row" onclick="toggleCheck(this)"><div class="price-check"></div><div class="price-info"><div class="price-type">4 Bedrooms · 1 Bathroom</div><div class="price-sqft">1,000 – 1,250 sq ft</div></div><div class="price-amt">$300</div></div>
-      <div class="price-row" onclick="toggleCheck(this)"><div class="price-check"></div><div class="price-info"><div class="price-type">4 Bedrooms · 2 Bathrooms</div><div class="price-sqft">1,250 – 1,500 sq ft</div></div><div class="price-amt">$330</div></div>
-      <div class="price-row" onclick="toggleCheck(this)"><div class="price-check"></div><div class="price-info"><div class="price-type">4 Bedrooms · 3 Bathrooms</div><div class="price-sqft">1,500 – 1,750 sq ft</div></div><div class="price-amt">$360</div></div>
-      <div class="price-row" onclick="toggleCheck(this)"><div class="price-check"></div><div class="price-info"><div class="price-type">4 Bedrooms · 4 Bathrooms</div><div class="price-sqft">1,750 – 2,000 sq ft</div></div><div class="price-amt">$400</div></div>
-      <div class="price-row" onclick="toggleCheck(this)"><div class="price-check"></div><div class="price-info"><div class="price-type">5 Bedrooms · 2 Bathrooms</div><div class="price-sqft">1,750 – 2,250 sq ft</div></div><div class="price-amt">$450</div></div>
-      <div class="price-row" onclick="toggleCheck(this)"><div class="price-check"></div><div class="price-info"><div class="price-type">5 Bedrooms · 3 Bathrooms</div><div class="price-sqft">2,000 – 2,500 sq ft</div></div><div class="price-amt">$500</div></div>
-      <div class="price-row" onclick="toggleCheck(this)"><div class="price-check"></div><div class="price-info"><div class="price-type">5 Bedrooms · 4 Bathrooms</div><div class="price-sqft">2,000 – 2,500 sq ft</div></div><div class="price-amt">$550</div></div>
-      <div class="price-row" onclick="toggleCheck(this)"><div class="price-check"></div><div class="price-info"><div class="price-type">5 Bedrooms · 5 Bathrooms</div><div class="price-sqft">2,500 – 3,000 sq ft</div></div><div class="price-amt">$600</div></div>
-      <div class="pricing-footer">If your home's size or description is not listed in this table, please send us the detailed information through our chat. We will provide you with a <strong>completely free quote</strong>.<br><br><a href="#contact">💬 Message us on Keeper Chat</a></div>
+      <div class="pricing-note">Every special occasion is quoted individually, because the price depends on the size of your space and what you need.</div>
+      <div class="moveinout-desc"><strong>Move-In / Move-Out</strong><br>Vacant property · 360° deep cleaning, inside and out. We build your quote from our Standard Pro rate for your property size, plus the inside of the refrigerator, oven, drawers and cabinets as needed.</div>
+      <div class="moveinout-desc"><strong>Post-Construction or Renovation Cleaning</strong><br>Removal of dust, residue and debris after construction work, for the whole property or the areas you choose.</div>
+      <div class="moveinout-desc"><strong>Events &amp; Parties</strong><br>Cleaning before or after your celebration, for the whole home or only what you need: the kitchen and dishes, the living area, and more.</div>
+      <div class="moveinout-desc"><strong>Large Window Jobs</strong><br>More than 10 windows, or glass walls.</div>
+      <div class="pricing-footer">Tell us about your space and what you need. We will provide you with a <strong>completely free quote</strong>.<br><br><a href="#contact">💬 Message us on Keeper Chat</a></div>
     </div>
 
     <div class="pricing-table" id="tab-adicionales">
+      <div class="pricing-note">Deep cleaning add-ons, starting at $20. Add any of these to your Standard Pro cleaning and choose the size that matches your space. Times are approximate.</div>
+      <div class="add-group-title">Windows — interior, standard size</div>
+      <p class="add-group-note">Interior glass and frames. Not included in Standard Pro. More than 10 windows or glass walls: custom quote.</p>
       <div class="additional-list">
-        <div class="additional-row" onclick="toggleAdditional(this)"><div class="add-check"></div><span class="add-label">🧊 Deep cleaning — Small refrigerator, single door <span style="font-size:0.75rem;color:var(--gray-mid);">(~1 hr)</span></span><span class="add-price">$35</span></div>
-        <div class="additional-row" onclick="toggleAdditional(this)"><div class="add-check"></div><span class="add-label">🧊 Deep cleaning — Medium refrigerator, single door <span style="font-size:0.75rem;color:var(--gray-mid);">(~1.5 hrs)</span></span><span class="add-price">$45</span></div>
-        <div class="additional-row" onclick="toggleAdditional(this)"><div class="add-check"></div><span class="add-label">🧊 Deep cleaning — Large refrigerator, double door <span style="font-size:0.75rem;color:var(--gray-mid);">(~2 hrs)</span></span><span class="add-price">$70</span></div>
-        <div class="additional-row" onclick="toggleAdditional(this)"><div class="add-check"></div><span class="add-label">🔥 Deep cleaning inside oven</span><span class="add-price">$45</span></div>
-        <div class="additional-row" onclick="toggleAdditional(this)"><div class="add-check"></div><span class="add-label">🗄️ Deep cleaning of kitchen drawers, cabinets and shelving</span><span class="add-price">$45</span></div>
-        <div class="additional-row" onclick="toggleAdditional(this)"><div class="add-check"></div><span class="add-label">🪟 Interior cleaning of window glass and frames</span><span class="add-price">$45</span></div>
-        <div class="additional-row" onclick="toggleAdditional(this)"><div class="add-check"></div><span class="add-label">🚿 Deep bathroom cleaning — includes interior of drawers, cabinets and storage niches</span><span class="add-price">$45</span></div>
-        <div class="additional-row" onclick="toggleAdditional(this)"><div class="add-check"></div><span class="add-label">👕 Laundry and clothes folding</span><span class="add-price">$35/load</span></div>
-        <div class="additional-row" onclick="toggleAdditional(this)"><div class="add-check"></div><span class="add-label">🛏️ Deep bedroom cleaning — includes folding and organizing clothes, meticulous organization of shoes, cleaning and organization of dresser, nightstand and bedroom accessories</span><span class="add-price">$90</span></div>
-        <div class="additional-row" onclick="toggleAdditional(this)"><div class="add-check"></div><span class="add-label">🏗️ Post-construction or renovation cleaning</span><span class="add-price">Upon request</span></div>
+        <div class="additional-row" data-group="windows" onclick="toggleAdditional(this)"><div class="add-check"></div><span class="add-label">1 – 3 windows <span class="add-time">(~30 min)</span></span><span class="add-price">$20</span></div>
+        <div class="additional-row" data-group="windows" onclick="toggleAdditional(this)"><div class="add-check"></div><span class="add-label">4 – 6 windows <span class="add-time">(~1 hr)</span></span><span class="add-price">$35</span></div>
+        <div class="additional-row" data-group="windows" onclick="toggleAdditional(this)"><div class="add-check"></div><span class="add-label">7 – 10 windows <span class="add-time">(~1.5 hrs)</span></span><span class="add-price">$55</span></div>
       </div>
-      <p class="additional-from">* Additional services starting at $35 each</p>
-      <div class="pricing-footer">If you need more information or have a special service not listed, message us on Keeper Chat. We will provide you with a <strong>completely free quote</strong>.<br><br><a href="#contact">💬 Message us on Keeper Chat</a></div>
+      <div class="add-group-title">Dishes</div>
+      <p class="add-group-note">One load equals a full dishwasher. Also selectable in the booking form.</p>
+      <div class="additional-list">
+        <div class="additional-row" data-group="dishes" data-sync="dishes" onclick="toggleAdditional(this)"><div class="add-check"></div><span class="add-label">Hand-washing dishes, per load <span class="add-time">(~30 – 40 min)</span></span><span class="add-price">$25</span></div>
+      </div>
+      <div class="add-group-title">Refrigerator — inside &amp; outside</div>
+      <p class="add-group-note">Behind the refrigerator is not included.</p>
+      <div class="additional-list">
+        <div class="additional-row" data-group="fridge" onclick="toggleAdditional(this)"><div class="add-check"></div><span class="add-label">Small, single door <span class="add-time">(~1 hr)</span></span><span class="add-price">$35</span></div>
+        <div class="additional-row" data-group="fridge" onclick="toggleAdditional(this)"><div class="add-check"></div><span class="add-label">Medium, single door <span class="add-time">(~1.5 hrs)</span></span><span class="add-price">$55</span></div>
+        <div class="additional-row" data-group="fridge" onclick="toggleAdditional(this)"><div class="add-check"></div><span class="add-label">Large, double door <span class="add-time">(~2 hrs)</span></span><span class="add-price">$70</span></div>
+      </div>
+      <div class="add-group-title">Oven</div>
+      <div class="additional-list">
+        <div class="additional-row" onclick="toggleAdditional(this)"><div class="add-check"></div><span class="add-label">Deep cleaning inside oven <span class="add-time">(~1.5 hrs)</span></span><span class="add-price">$55</span></div>
+      </div>
+      <div class="add-group-title">Kitchen drawers, cabinets &amp; shelving</div>
+      <p class="add-group-note">Inside of drawers, cabinets and shelving. Does not include the oven or refrigerator.</p>
+      <div class="additional-list">
+        <div class="additional-row" data-group="cabinets" onclick="toggleAdditional(this)"><div class="add-check"></div><span class="add-label">Studio mini kitchen <span class="add-time">(~1 hr)</span></span><span class="add-price">$35</span></div>
+        <div class="additional-row" data-group="cabinets" onclick="toggleAdditional(this)"><div class="add-check"></div><span class="add-label">Medium apartment kitchen <span class="add-time">(~1.5 hrs)</span></span><span class="add-price">$55</span></div>
+        <div class="additional-row" data-group="cabinets" onclick="toggleAdditional(this)"><div class="add-check"></div><span class="add-label">Large apartment kitchen <span class="add-time">(~2 hrs)</span></span><span class="add-price">$70</span></div>
+      </div>
+      <div class="add-group-title">Bathroom deep cleaning</div>
+      <p class="add-group-note">Includes the interior of drawers, cabinets and storage niches.</p>
+      <div class="additional-list">
+        <div class="additional-row" data-group="bath" onclick="toggleAdditional(this)"><div class="add-check"></div><span class="add-label">Small bathroom <span class="add-time">(~1 hr)</span></span><span class="add-price">$35</span></div>
+        <div class="additional-row" data-group="bath" onclick="toggleAdditional(this)"><div class="add-check"></div><span class="add-label">Medium bathroom <span class="add-time">(~1.5 hrs)</span></span><span class="add-price">$55</span></div>
+        <div class="additional-row" data-group="bath" onclick="toggleAdditional(this)"><div class="add-check"></div><span class="add-label">Large bathroom / Primary suite (double sink) <span class="add-time">(~2 hrs)</span></span><span class="add-price">$70</span></div>
+      </div>
+      <div class="add-group-title">Bedroom deep cleaning &amp; organization</div>
+      <p class="add-group-note">Folding and organizing clothes, organizing shoes, cleaning the dresser, nightstand and closet.</p>
+      <div class="additional-list">
+        <div class="additional-row" data-group="bed" onclick="toggleAdditional(this)"><div class="add-check"></div><span class="add-label">Studio mini <span class="add-time">(~1.5 hrs)</span></span><span class="add-price">$55</span></div>
+        <div class="additional-row" data-group="bed" onclick="toggleAdditional(this)"><div class="add-check"></div><span class="add-label">Medium bedroom <span class="add-time">(~2 hrs)</span></span><span class="add-price">$70</span></div>
+        <div class="additional-row" data-group="bed" onclick="toggleAdditional(this)"><div class="add-check"></div><span class="add-label">Large bedroom <span class="add-time">(~3 hrs)</span></span><span class="add-price">$105</span></div>
+      </div>
+      <div class="add-group-title">Laundry</div>
+      <p class="add-group-note">Washing and drying while we clean is included at no charge. This service covers folding and organizing.</p>
+      <div class="additional-list">
+        <div class="additional-row" onclick="toggleAdditional(this)"><div class="add-check"></div><span class="add-label">Laundry folding &amp; organizing, per load</span><span class="add-price">$35</span></div>
+      </div>
+      <div class="pricing-footer" style="margin-top:28px;">If you need more information or have a special service not listed, message us on Keeper Chat. We will provide you with a <strong>completely free quote</strong>.<br><br><a href="#contact">💬 Message us on Keeper Chat</a></div>
     </div>
   </div>
 </section>
@@ -417,6 +454,12 @@
       <div class="form-block">
         <div class="form-section-title">01 — About Your Home</div>
         <div class="form-grid">
+          <div class="form-group full">
+            <label>Kitchen — Do you have a dishwasher?</label>
+            <label class="radio-opt"><input type="radio" name="dishwasher" value="Has dishwasher (loading/unloading included)" onchange="onDishwasherChange()"/> I have a dishwasher <span>(loading and unloading is included)</span></label>
+            <label class="radio-opt"><input type="radio" name="dishwasher" value="No dishwasher - please hand-wash dishes (+$25 per load)" onchange="onDishwasherChange()"/> No dishwasher, and I need my dishes hand-washed <span>(+$25 per load)</span></label>
+            <label class="radio-opt"><input type="radio" name="dishwasher" value="No dishwasher - no dish washing needed" onchange="onDishwasherChange()"/> No dishwasher, and no dish washing needed</label>
+          </div>
           <div class="form-group"><label>Property Size (sq ft)</label><input type="text" name="sqft" placeholder="e.g. 850"/></div>
           <div class="form-group"><label>Number of Bedrooms</label><input type="text" name="cuartos" placeholder="e.g. 2"/></div>
           <div class="form-group">
@@ -472,7 +515,8 @@
 
       <div class="payment-block">
         <div class="payment-title">03 — Reserve Your Appointment</div>
-        <p class="payment-info">To confirm your booking, a deposit of <strong>20% of the total service value</strong> is required. The remaining balance will be collected upon completion of the service.</p>
+        <p class="payment-info" id="depositIntro">To confirm your booking, a deposit of <strong>20% of the total service value</strong> is required. The remaining balance will be collected upon completion of the service.</p>
+        <p class="payment-info"><strong>The 20% deposit is only for your first appointment.</strong> After that, you'll receive your invoice when the service is done.</p>
 
         <!-- SERVICE SELECTOR FOR DEPOSIT CALCULATION -->
         <div class="terms-block" style="margin-bottom:20px;">
@@ -481,38 +525,21 @@
             <select id="serviceSelect" onchange="calculateDeposit()" style="background:#F2F2F0;border:1px solid #DDDDD8;color:#3A3A3A;font-family:'Montserrat',sans-serif;font-size:0.87rem;font-weight:500;padding:14px 16px;outline:none;-webkit-appearance:none;">
               <option value="">-- Select a service --</option>
               <optgroup label="Standard Cleaning">
-                <option value="90">Studio / 1 Bed / 1 Bath (350–500 sq ft) — $90</option>
-                <option value="120">2 Bed / 1 Bath (500–750 sq ft) — $120</option>
-                <option value="150">2 Bed / 2 Bath (750–1,000 sq ft) — $150</option>
-                <option value="150">3 Bed / 1 Bath (750–1,000 sq ft) — $150</option>
-                <option value="180">3 Bed / 2 Bath (1,000–1,250 sq ft) — $180</option>
-                <option value="210">3 Bed / 3 Bath (1,000–1,250 sq ft) — $210</option>
-                <option value="210">4 Bed / 1 Bath (1,000–1,250 sq ft) — $210</option>
-                <option value="240">4 Bed / 2 Bath (1,250–1,500 sq ft) — $240</option>
-                <option value="270">4 Bed / 3 Bath (1,500–1,750 sq ft) — $270</option>
-                <option value="300">4 Bed / 4 Bath (1,750–2,000 sq ft) — $300</option>
-                <option value="300">5 Bed / 2 Bath (1,750–2,000 sq ft) — $300</option>
-                <option value="350">5 Bed / 3 Bath (2,000–2,500 sq ft) — $350</option>
-                <option value="400">5 Bed / 4 Bath (2,000–2,500 sq ft) — $400</option>
-                <option value="450">5 Bed / 5 Bath (2,500–3,000 sq ft) — $450</option>
-              </optgroup>
-              <optgroup label="Move-In / Move-Out">
-                <option value="150">Studio / 1 Bed (350–500 sq ft) — $150</option>
-                <option value="180">2 Bed / 1 Bath (500–750 sq ft) — $180</option>
-                <option value="210">2 Bed / 2 Bath (750–1,000 sq ft) — $210</option>
-                <option value="210">3 Bed / 1 Bath (750–1,000 sq ft) — $210</option>
-                <option value="240">3 Bed / 2 Bath (1,000–1,250 sq ft) — $240</option>
-                <option value="270">3 Bed / 3 Bath (1,000–1,250 sq ft) — $270</option>
-                <option value="300">4 Bed / 1 Bath (1,000–1,250 sq ft) — $300</option>
-                <option value="330">4 Bed / 2 Bath (1,250–1,500 sq ft) — $330</option>
-                <option value="360">4 Bed / 3 Bath (1,500–1,750 sq ft) — $360</option>
-                <option value="400">4 Bed / 4 Bath (1,750–2,000 sq ft) — $400</option>
-                <option value="450">5 Bed / 2 Bath (1,750–2,250 sq ft) — $450</option>
-                <option value="500">5 Bed / 3 Bath (2,000–2,500 sq ft) — $500</option>
-                <option value="550">5 Bed / 4 Bath (2,000–2,500 sq ft) — $550</option>
-                <option value="600">5 Bed / 5 Bath (2,500–3,000 sq ft) — $600</option>
+                <option value="90">Studio Mini (250 – 474 sq ft) — $90</option>
+                <option value="100">1 Bedroom · 1 Bathroom (475 – 700 sq ft) — $100</option>
+                <option value="130">2 Bedrooms · 1 Bathroom or 1 Bedroom · 2 Bathrooms (700 – 850 sq ft) — $130</option>
+                <option value="165">2 Bedrooms · 2 Bathrooms or 3 Bedrooms · 1 Bathroom (850 – 1,000 sq ft) — $165</option>
+                <option value="200">3 Bedrooms · 2 Bathrooms (1,000 – 1,250 sq ft) — $200</option>
+                <option value="230">3 Bedrooms · 3 Bathrooms or 4 Bedrooms · 1 Bathroom (1,000 – 1,250 sq ft) — $230</option>
+                <option value="265">4 Bedrooms · 2 Bathrooms (1,250 – 1,500 sq ft) — $265</option>
+                <option value="300">4 Bedrooms · 3 Bathrooms (1,500 – 1,750 sq ft) — $300</option>
+                <option value="330">4 Bedrooms · 4 Bathrooms or 5 Bedrooms · 2 Bathrooms (1,750 – 2,000 sq ft) — $330</option>
+                <option value="385">5 Bedrooms · 3 Bathrooms (2,000 – 2,500 sq ft) — $385</option>
+                <option value="440">5 Bedrooms · 4 Bathrooms (2,000 – 2,500 sq ft) — $440</option>
+                <option value="495">5 Bedrooms · 5 Bathrooms (2,500 – 3,000 sq ft) — $495</option>
               </optgroup>
             </select>
+            <p style="font-size:0.74rem;color:var(--gray-mid);font-style:italic;margin-top:6px;">Move-In / Move-Out, post-construction and event cleaning are quoted individually. We will send you your quote and deposit amount.</p>
 
             <!-- DEPOSIT SUMMARY -->
             <div id="depositSummary" style="display:none;background:#1B2A4A;padding:20px 24px;margin-top:8px;">
@@ -520,11 +547,11 @@
                 <span style="color:rgba(255,255,255,0.7);font-size:0.82rem;font-weight:500;">Total Service:</span>
                 <span id="totalAmt" style="color:white;font-family:'Playfair Display',serif;font-size:1.1rem;font-weight:700;"></span>
               </div>
-              <div style="display:flex;justify-content:space-between;align-items:center;padding-top:12px;border-top:1px solid rgba(255,255,255,0.15);">
+              <div id="depositRow" style="display:flex;justify-content:space-between;align-items:center;padding-top:12px;border-top:1px solid rgba(255,255,255,0.15);">
                 <span style="color:rgba(255,255,255,0.7);font-size:0.82rem;font-weight:500;">Deposit Required (20%):</span>
                 <span id="depositAmt" style="color:#B8965A;font-family:'Playfair Display',serif;font-size:1.4rem;font-weight:700;"></span>
               </div>
-              <p style="color:rgba(255,255,255,0.45);font-size:0.72rem;margin-top:12px;">Remaining balance due after service completion.</p>
+              <p id="balanceNote" style="color:rgba(255,255,255,0.45);font-size:0.72rem;margin-top:12px;">Remaining balance due after service completion.</p>
             </div>
           </div>
         </div>
@@ -535,7 +562,7 @@
       </div>
       <div class="terms-block">
           <div class="terms-title">Terms &amp; Conditions</div>
-          <p class="terms-text">A 20% deposit is required to reserve your appointment. You may cancel or reschedule with at least 24 hours notice. Cancellations or rescheduling requests made with less than 24 hours notice are non-refundable.</p>
+          <p class="terms-text">For first-time clients, a 20% deposit is required to reserve your appointment. You may cancel or reschedule with at least 24 hours notice. Cancellations or rescheduling requests made with less than 24 hours notice are non-refundable.</p>
           <label class="terms-check">
             <input type="checkbox" name="terminos" required/>
             <span class="terms-box"></span>
@@ -645,8 +672,7 @@
       <p style="color:var(--gray-mid);font-size:0.9rem;max-width:480px;margin:0 auto 40px;line-height:1.8;">We will contact you shortly to confirm your appointment and payment details.
       </p>
       <p style="font-family:'Playfair Display',serif;color:var(--navy);font-size:1rem;font-weight:700;max-width:520px;margin:16px auto 40px;line-height:1.8;font-style:italic;">"Your home deserves the very best — and we are truly honored to care for it. Thank you for trusting N&amp;E Cleaning Service. We look forward to making your space shine."</p>
-
-      
+    </div>
   </div>
 </section>
 
@@ -716,7 +742,7 @@
 </footer>
 
 <script>
-  function calculateDeposit() {
+    function calculateDeposit() {
     const select = document.getElementById('serviceSelect');
     const baseTotal = parseFloat(select.value) || 0;
     const summary = document.getElementById('depositSummary');
@@ -728,12 +754,10 @@
       return;
     }
 
-    // Sum additional services
-    const additionalRows = document.querySelectorAll('.additional-row.selected .add-price');
+    // Sum selected add-ons (includes hand-washing dishes when selected)
     let additionalTotal = 0;
-    additionalRows.forEach(el => {
-      const price = parseFloat(el.textContent.replace('$','')) || 0;
-      additionalTotal += price;
+    document.querySelectorAll('.additional-row.selected .add-price').forEach(el => {
+      additionalTotal += parseFloat(el.textContent.replace(/[^0-9.]/g, '')) || 0;
     });
 
     const total = baseTotal + additionalTotal;
@@ -745,7 +769,6 @@
     summary.style.display = 'block';
     payBtn.style.display = 'block';
 
-    // Update invoice
     if (document.getElementById('invoiceTotal')) {
       document.getElementById('invoiceTotal').textContent = '$' + total.toFixed(2);
       document.getElementById('invoiceDeposit').textContent = '$' + deposit.toFixed(2);
@@ -753,7 +776,23 @@
     }
   }
 
-  function selectPayment(method, el) {
+  function onDishwasherChange() {
+    const r = document.querySelector('input[name="dishwasher"]:checked');
+    const row = document.querySelector('.additional-row[data-sync="dishes"]');
+    if (row) row.classList.toggle('selected', !!(r && r.value.indexOf('hand-wash') !== -1));
+    calculateDeposit();
+  }
+
+  function bathText(get) {
+    return 'Half: ' + (get('halfBath') || 0) + ' · Full: ' + (get('fullBath') || 0) + ' · Primary: ' + (get('primaryBath') || 0);
+  }
+
+  function dishText() {
+    const r = document.querySelector('input[name="dishwasher"]:checked');
+    return r ? r.value : 'Not specified';
+  }
+
+    function selectPayment(method, el) {
     const zelleSection = document.getElementById('zelleSection');
     const cashSection = document.getElementById('cashSection');
     if (method === 'zelle') {
@@ -770,7 +809,7 @@
     const get = n => { const el = f ? f.querySelector(`[name="${n}"]`) : null; return el ? el.value : ''; };
     const selectedServices = [...document.querySelectorAll('.price-check.checked')].map(c => c.closest('.price-row').querySelector('.price-type').textContent).join(', ') || 'Not selected';
     const selectedAdditional = [...document.querySelectorAll('.additional-row.selected')].map(r => r.querySelector('.add-label').textContent).join(', ') || 'None';
-    const body = `BOOKING CONFIRMATION — N&E CLEANING SERVICE\n\nCLIENT HAS CONFIRMED ZELLE PAYMENT WAS SENT\n\n--- SERVICE ---\n${selectedServices}\n\n--- ADDITIONAL SERVICES ---\n${selectedAdditional}\n\n--- PROPERTY ---\nSize: ${get('sqft')} sq ft\nBedrooms: ${get('cuartos')}\nBathrooms: ${get('banos')}\nAddress: ${get('direccion')}\nDate: ${get('fecha')}\nTime: ${get('horario')}\n\n--- CLIENT INFO ---\nName: ${get('nombre')}\nPhone: ${get('telefono')}\nEmail: ${get('email')}\n\nNotes: ${get('notas') || 'None'}`;
+    const body = `BOOKING CONFIRMATION — N&E CLEANING SERVICE\n\nCLIENT HAS CONFIRMED ZELLE PAYMENT WAS SENT\n\n--- SERVICE ---\n${selectedServices}\n\n--- ADDITIONAL SERVICES ---\n${selectedAdditional}\n\n--- PROPERTY ---\nSize: ${get('sqft')} sq ft\nBedrooms: ${get('cuartos')}\nBathrooms: ${bathText(get)}\nDishwasher: ${dishText()}\nAddress: ${get('direccion')}\nDate: ${get('fecha')}\nTime: ${get('horario')}\n\n--- CLIENT INFO ---\nName: ${get('nombre')}\nPhone: ${get('telefono')}\nEmail: ${get('email')}\n\nNotes: ${get('notas') || 'None'}`;
     window.location.href = `mailto:necleaningservice@yahoo.com?subject=Booking%20Confirmation%20-%20N%26E%20Cleaning&body=${encodeURIComponent(body)}`;
   }
 
@@ -779,13 +818,11 @@
     const dateInput = document.getElementById('fechaInput');
     if (!dateInput) return;
 
-    const holidays2026 = [
-      '2026-01-01',
-      '2026-05-25',
-      '2026-07-04',
-      '2026-09-07',
-      '2026-11-26',
-      '2026-12-25',
+    const holidays = [
+      // 2026
+      '2026-01-01', '2026-05-25', '2026-07-04', '2026-09-07', '2026-11-26', '2026-12-25',
+      // 2027
+      '2027-01-01', '2027-05-31', '2027-07-04', '2027-09-06', '2027-11-25', '2027-12-25',
     ];
 
     // Set min date to today
@@ -797,10 +834,14 @@
       if (!val) return;
       const d = new Date(val + 'T12:00:00');
       const day = d.getDay();
-      if (day === 0 || day === 6 || holidays2026.includes(val)) {
+      if (day === 0 || day === 6 || holidays.includes(val)) {
         this.value = '';
         this.style.borderColor = '#B8965A';
+        const warn = document.getElementById('dateWarning');
+        if (warn) warn.style.display = 'block';
       } else {
+        const warn = document.getElementById('dateWarning');
+        if (warn) warn.style.display = 'none';
         this.style.borderColor = '#2A7A4A';
         this.style.background = '#F5FDF7';
       }
@@ -809,7 +850,17 @@
   document.addEventListener('DOMContentLoaded', setupDateRestrictions);
 
   function toggleAdditional(el) {
+    const g = el.dataset.group;
+    if (g && !el.classList.contains('selected')) {
+      document.querySelectorAll('.additional-row[data-group="' + g + '"].selected').forEach(r => r.classList.remove('selected'));
+    }
     el.classList.toggle('selected');
+    if (el.dataset.sync === 'dishes') {
+      const on = el.classList.contains('selected');
+      document.querySelectorAll('input[name="dishwasher"]').forEach(r => {
+        if (r.value.indexOf('hand-wash') !== -1) r.checked = on;
+      });
+    }
     calculateDeposit();
   }
 
@@ -825,7 +876,7 @@
       document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
       document.getElementById('tab-' + tab).classList.add('active');
       const btns = document.querySelectorAll('.tab-btn');
-      const map = { standard:0, moveinout:1, adicionales:2 };
+      const map = { standard:0, adicionales:1, moveinout:2 };
       btns[map[tab]].classList.add('active');
     }, 300);
   }
@@ -838,7 +889,7 @@
     const get = n => { const el = f.querySelector(`[name="${n}"]`); return el ? el.value : ''; };
     const selectedServices = [...document.querySelectorAll('.price-check.checked')].map(c => c.closest('.price-row').querySelector('.price-type').textContent).join(', ') || 'Not selected';
     const selectedAdditional = [...document.querySelectorAll('.additional-row.selected')].map(r => r.querySelector('.add-label').textContent).join(', ') || 'None';
-    const body = `BOOKING REQUEST — N&E CLEANING SERVICE\n\n--- SELECTED SERVICE ---\n${selectedServices}\n\n--- ADDITIONAL SERVICES ---\n${selectedAdditional}\n\n--- PROPERTY DETAILS ---\nSize: ${get('sqft')} sq ft\nBedrooms: ${get('cuartos')}\nBathrooms: ${get('banos')}\nAddress: ${get('direccion')}\nPreferred Date: ${get('fecha')}\nTime Slot: ${get('horario')}\n\n--- CONTACT INFORMATION ---\nName: ${get('nombre')}\nPhone: ${get('telefono')}\nEmail: ${get('email')}\n\n--- CLIENT NOTES ---\n${get('notas') || 'None'}\n\n--- DEPOSIT ---\nA 20% deposit is required to confirm this booking.`;
+    const body = `BOOKING REQUEST — N&E CLEANING SERVICE\n\n--- SELECTED SERVICE ---\n${selectedServices}\n\n--- ADDITIONAL SERVICES ---\n${selectedAdditional}\n\n--- PROPERTY DETAILS ---\nSize: ${get('sqft')} sq ft\nBedrooms: ${get('cuartos')}\nBathrooms: ${bathText(get)}\nDishwasher: ${dishText()}\nAddress: ${get('direccion')}\nPreferred Date: ${get('fecha')}\nTime Slot: ${get('horario')}\n\n--- CONTACT INFORMATION ---\nName: ${get('nombre')}\nPhone: ${get('telefono')}\nEmail: ${get('email')}\n\n--- CLIENT NOTES ---\n${get('notas') || 'None'}\n\n--- DEPOSIT ---\nA 20% deposit is required to confirm this booking.`;
     window.location.href = `mailto:necleaningservice@yahoo.com?subject=Booking%20Request%20-%20N%26E%20Cleaning%20Service&body=${encodeURIComponent(body)}`;
     f.style.display = 'none';
     document.getElementById('form-success').style.display = 'block';
