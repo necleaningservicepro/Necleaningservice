@@ -14,7 +14,7 @@
     --gold: #B8965A;
     --gold-light: #D4AF7A;
     --gray-dark: #3A3A3A;
-    --gray-mid: #6A6A6A;
+    --gray-mid: #4F4F4F;
     --gray-light: #C8C8C5;
     --border: #DDDDD8;
   }
@@ -31,7 +31,7 @@
   }
   .nav-logo { font-family:'Playfair Display',serif; font-weight:900; font-size:1.1rem; letter-spacing:0.06em; color:var(--navy); }
   .nav-links { display:flex; gap:36px; list-style:none; }
-  .nav-links a { font-size:0.68rem; font-weight:700; letter-spacing:0.15em; text-transform:uppercase; color:var(--gray-dark); text-decoration:none; transition:color 0.2s; }
+  .nav-links a { font-size:0.76rem; font-weight:700; letter-spacing:0.15em; text-transform:uppercase; color:var(--gray-dark); text-decoration:none; transition:color 0.2s; }
   .nav-links a:hover { color:var(--gold); }
 
   /* VECTOR BACKGROUNDS */
@@ -48,36 +48,36 @@
     content:''; position:absolute; inset:0;
     background:radial-gradient(ellipse at 60% 40%, rgba(184,150,90,0.07) 0%, transparent 65%);
   }
-  .hero-eyebrow { font-size:0.68rem; font-weight:700; letter-spacing:0.28em; text-transform:uppercase; color:var(--gold); margin-bottom:24px; animation:fadeUp 0.6s ease both; position:relative; z-index:1; }
+  .hero-eyebrow { font-size:0.76rem; font-weight:700; letter-spacing:0.28em; text-transform:uppercase; color:var(--gold); margin-bottom:24px; animation:fadeUp 0.6s ease both; position:relative; z-index:1; }
   .hero h1 { font-family:'Playfair Display',serif; font-weight:900; font-size:clamp(3.2rem,8vw,6.5rem); color:var(--navy); line-height:1.0; margin-bottom:10px; animation:fadeUp 0.7s 0.1s ease both; position:relative; z-index:1; }
-  .hero-sub { font-size:0.7rem; font-weight:600; letter-spacing:0.3em; text-transform:uppercase; color:var(--gray-mid); margin-bottom:32px; animation:fadeUp 0.7s 0.2s ease both; position:relative; z-index:1; }
-  .hero-desc { max-width:580px; font-size:0.93rem; font-weight:500; color:var(--gray-dark); line-height:1.95; margin-bottom:16px; animation:fadeUp 0.7s 0.3s ease both; position:relative; z-index:1; }
-  .hero-insurance { max-width:520px; font-size:0.82rem; font-weight:500; color:var(--navy); font-style:italic; margin-bottom:44px; padding:14px 20px; border-left:3px solid var(--gold); background:rgba(184,150,90,0.06); text-align:left; animation:fadeUp 0.7s 0.4s ease both; position:relative; z-index:1; }
-  .btn-primary { display:inline-block; background:var(--navy); color:var(--white); font-size:0.7rem; font-weight:700; letter-spacing:0.18em; text-transform:uppercase; padding:16px 42px; text-decoration:none; transition:background 0.25s,transform 0.2s; animation:fadeUp 0.7s 0.5s ease both; position:relative; z-index:1; }
+  .hero-sub { font-size:0.78rem; font-weight:600; letter-spacing:0.3em; text-transform:uppercase; color:var(--gray-mid); margin-bottom:32px; animation:fadeUp 0.7s 0.2s ease both; position:relative; z-index:1; }
+  .hero-desc { max-width:580px; font-size:1.03rem; font-weight:500; color:var(--gray-dark); line-height:1.75; margin-bottom:16px; animation:fadeUp 0.7s 0.3s ease both; position:relative; z-index:1; }
+  .hero-insurance { max-width:520px; font-size:0.91rem; font-weight:500; color:var(--navy); font-style:italic; margin-bottom:44px; padding:14px 20px; border-left:3px solid var(--gold); background:rgba(184,150,90,0.06); text-align:left; animation:fadeUp 0.7s 0.4s ease both; position:relative; z-index:1; }
+  .btn-primary { display:inline-block; background:var(--navy); color:var(--white); font-size:0.78rem; font-weight:700; letter-spacing:0.18em; text-transform:uppercase; padding:16px 42px; text-decoration:none; transition:background 0.25s,transform 0.2s; animation:fadeUp 0.7s 0.5s ease both; position:relative; z-index:1; }
   .btn-primary:hover { background:var(--gold); transform:translateY(-2px); }
 
   /* SECTIONS */
-  section { padding:100px 48px; position:relative; overflow:hidden; }
+  section { padding:84px 48px; position:relative; overflow:hidden; }
   section:nth-child(even) { background:var(--bg-alt); }
   section:nth-child(odd) { background:var(--bg-main); }
   .section-inner { max-width:1120px; margin:0 auto; position:relative; z-index:1; }
-  .section-label { font-size:0.63rem; font-weight:700; letter-spacing:0.26em; text-transform:uppercase; color:var(--gold); margin-bottom:14px; }
+  .section-label { font-size:0.7rem; font-weight:700; letter-spacing:0.26em; text-transform:uppercase; color:var(--gold); margin-bottom:14px; }
   .section-title { font-family:'Playfair Display',serif; font-weight:900; font-size:clamp(2rem,4vw,3rem); color:var(--navy); line-height:1.12; margin-bottom:22px; }
   .divider { width:44px; height:2px; background:var(--gold); margin-bottom:44px; }
 
   /* ABOUT */
   .about-grid { display:grid; grid-template-columns:1fr 1fr; gap:80px; align-items:center; }
-  .about-text p { font-size:0.93rem; font-weight:500; color:var(--gray-dark); line-height:1.95; margin-bottom:18px; }
+  .about-text p { font-size:1.03rem; font-weight:500; color:var(--gray-dark); line-height:1.75; margin-bottom:18px; }
   .about-visual { background:var(--navy); padding:48px 40px; position:relative; }
   .about-visual::before { content:''; position:absolute; top:-12px; left:-12px; right:12px; bottom:12px; border:1px solid var(--gold); z-index:0; }
   .about-stat { position:relative; z-index:1; padding:20px 0; border-bottom:1px solid rgba(255,255,255,0.1); }
   .about-stat:last-child { border-bottom:none; }
   .about-stat-num { font-family:'Playfair Display',serif; font-size:2.4rem; color:var(--gold); font-weight:700; }
-  .about-stat-label { font-size:0.68rem; letter-spacing:0.15em; text-transform:uppercase; color:rgba(255,255,255,0.55); font-weight:500; }
+  .about-stat-label { font-size:0.76rem; letter-spacing:0.15em; text-transform:uppercase; color:rgba(255,255,255,0.55); font-weight:500; }
 
   /* SERVICES */
   .services-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:2px; margin-top:48px; }
-  .service-card { background:var(--white); padding:44px 36px; transition:background 0.3s,transform 0.3s; position:relative; overflow:hidden; }
+  .service-card { background:var(--white); padding:32px 24px; transition:background 0.3s,transform 0.3s; position:relative; overflow:hidden; }
   .service-card:hover { background:var(--navy); transform:translateY(-5px); }
   .service-card:hover .service-title,
   .service-card:hover .service-desc,
@@ -89,55 +89,86 @@
   .card-vector { position:absolute; bottom:-20px; right:-20px; opacity:0.04; pointer-events:none; transition:opacity 0.3s; }
   .service-icon { font-size:2rem; margin-bottom:20px; position:relative; z-index:1; }
   .service-title { font-family:'Playfair Display',serif; font-weight:700; font-size:1.15rem; color:var(--navy); margin-bottom:14px; transition:color 0.3s; position:relative; z-index:1; }
-  .service-desc { font-size:0.83rem; font-weight:500; color:var(--gray-dark); line-height:1.85; margin-bottom:20px; transition:color 0.3s; position:relative; z-index:1; }
-  .service-note { font-size:0.78rem; font-style:italic; color:var(--navy); padding:12px 16px; border-left:2px solid var(--gold); background:rgba(184,150,90,0.05); margin-bottom:20px; line-height:1.7; transition:color 0.3s; position:relative; z-index:1; }
+  .service-desc { font-size:0.92rem; font-weight:500; color:var(--gray-dark); line-height:1.85; margin-bottom:20px; transition:color 0.3s; position:relative; z-index:1; }
+  .service-note { font-size:0.86rem; font-style:italic; color:var(--navy); padding:12px 16px; border-left:2px solid var(--gold); background:rgba(184,150,90,0.05); margin-bottom:20px; line-height:1.7; transition:color 0.3s; position:relative; z-index:1; }
   .service-list { list-style:none; margin-bottom:24px; position:relative; z-index:1; }
-  .service-list li { font-size:0.8rem; color:var(--gray-dark); padding:6px 0; border-bottom:1px solid var(--border); display:flex; align-items:flex-start; gap:10px; transition:color 0.3s,border-color 0.3s; }
+  .service-list li { font-weight:500; font-size:0.89rem; color:var(--gray-dark); padding:6px 0; border-bottom:1px solid var(--border); display:flex; align-items:flex-start; gap:10px; transition:color 0.3s,border-color 0.3s; }
   .service-list li::before { content:'—'; color:var(--gold); font-weight:700; flex-shrink:0; margin-top:1px; }
   .service-price { font-family:'Playfair Display',serif; font-size:1.1rem; color:var(--gold); font-weight:700; margin-bottom:20px; position:relative; z-index:1; }
-  .service-btn { display:block; text-align:center; padding:13px 20px; background:var(--navy); color:var(--white); font-size:0.66rem; font-weight:700; letter-spacing:0.15em; text-transform:uppercase; text-decoration:none; transition:background 0.25s; position:relative; z-index:1; }
+  .service-btn { display:block; text-align:center; padding:13px 20px; background:var(--navy); color:var(--white); font-size:0.74rem; font-weight:700; letter-spacing:0.15em; text-transform:uppercase; text-decoration:none; transition:background 0.25s; position:relative; z-index:1; }
   .service-btn:hover { background:var(--gold); }
 
   /* PRICING */
   .pricing-tabs { display:flex; border-bottom:2px solid var(--border); margin-bottom:36px; flex-wrap:wrap; }
-  .tab-btn { font-family:'Montserrat',sans-serif; font-size:0.7rem; font-weight:700; letter-spacing:0.12em; text-transform:uppercase; padding:14px 24px; cursor:pointer; background:none; border:none; color:var(--gray-mid); border-bottom:2px solid transparent; margin-bottom:-2px; transition:all 0.2s; }
+  .tab-btn { font-family:'Montserrat',sans-serif; font-size:0.78rem; font-weight:700; letter-spacing:0.12em; text-transform:uppercase; padding:14px 24px; cursor:pointer; background:none; border:none; color:var(--gray-mid); border-bottom:2px solid transparent; margin-bottom:-2px; transition:all 0.2s; }
   .tab-btn.active { color:var(--navy); border-bottom-color:var(--gold); }
   .pricing-table { display:none; }
   .pricing-table.active { display:block; }
-  .pricing-note { font-size:0.83rem; font-style:italic; color:var(--navy); font-weight:500; padding:16px 22px; margin-bottom:16px; border-left:3px solid var(--gold); background:var(--white); }
-  .moveinout-desc { padding:18px 22px; margin-bottom:16px; background:var(--white); border-left:3px solid var(--gold); font-size:0.83rem; color:var(--gray-dark); line-height:1.8; }
-  .price-row { display:grid; grid-template-columns:36px 1fr auto; align-items:center; gap:12px; padding:16px 22px; background:var(--white); margin-bottom:2px; border-left:3px solid transparent; transition:border-color 0.2s,background 0.2s; cursor:pointer; }
+  .pricing-note { font-size:0.92rem; font-style:italic; color:var(--navy); font-weight:500; padding:16px 22px; margin-bottom:16px; border-left:3px solid var(--gold); background:var(--white); }
+  .moveinout-desc { padding:18px 22px; margin-bottom:16px; background:var(--white); border-left:3px solid var(--gold); font-size:0.92rem; color:var(--gray-dark); line-height:1.8; }
+  .price-row { display:grid; grid-template-columns:36px 1fr auto; align-items:center; gap:10px; padding:12px 16px; background:var(--white); margin-bottom:2px; border-left:3px solid transparent; transition:border-color 0.2s,background 0.2s; cursor:pointer; }
   .price-row:hover { border-left-color:var(--gold); background:#fafaf8; }
   .price-check { width:20px; height:20px; border:1px solid var(--gold); background:transparent; display:flex; align-items:center; justify-content:center; flex-shrink:0; transition:background 0.2s; pointer-events:none; }
   .price-check.checked { background:var(--gold); }
-  .price-check.checked::after { content:'✓'; color:white; font-size:0.72rem; font-weight:700; }
-  .price-info .price-type { font-weight:600; font-size:0.86rem; color:var(--gray-dark); }
-  .price-info .price-sqft { font-size:0.74rem; color:var(--gray-mid); margin-top:2px; }
+  .price-check.checked::after { content:'✓'; color:white; font-size:0.8rem; font-weight:700; }
+  .price-info .price-type { font-weight:600; font-size:0.95rem; color:var(--gray-dark); }
+  .price-info .price-sqft { font-size:0.82rem; color:var(--gray-mid); margin-top:2px; }
   .price-amt { font-family:'Playfair Display',serif; font-size:1.3rem; font-weight:700; color:var(--gold); white-space:nowrap; }
-  .pricing-footer { margin-top:20px; padding:20px 22px; background:var(--white); border-left:3px solid var(--gold); font-size:0.83rem; color:var(--gray-dark); line-height:1.8; }
+  .pricing-footer { margin-top:20px; padding:20px 22px; background:var(--white); border-left:3px solid var(--gold); font-size:0.92rem; color:var(--gray-dark); line-height:1.8; }
   .pricing-footer a { color:var(--navy); font-weight:700; text-decoration:none; }
   .pricing-footer a:hover { color:var(--gold); }
 
   /* ADDITIONAL */
   .additional-list { display:flex; flex-direction:column; gap:2px; margin-bottom:28px; }
-  .additional-row { display:grid; grid-template-columns:36px 1fr auto; align-items:center; gap:12px; padding:16px 22px; background:var(--white); border-left:3px solid transparent; transition:border-color 0.2s; cursor:pointer; }
+  .additional-row { display:grid; grid-template-columns:36px 1fr auto; align-items:center; gap:10px; padding:12px 16px; background:var(--white); border-left:3px solid transparent; transition:border-color 0.2s; cursor:pointer; }
   .additional-row:hover { border-left-color:var(--gold); }
   .additional-row.selected { border-left-color:var(--gold); background:#fafaf8; }
   .add-check { width:20px; height:20px; border:1px solid var(--gold); background:transparent; display:flex; align-items:center; justify-content:center; flex-shrink:0; transition:background 0.2s; pointer-events:none; }
   .additional-row.selected .add-check { background:var(--gold); }
-  .additional-row.selected .add-check::after { content:'✓'; color:white; font-size:0.72rem; font-weight:700; }
-  .add-label { font-size:0.86rem; color:var(--gray-dark); font-weight:500; }
+  .additional-row.selected .add-check::after { content:'✓'; color:white; font-size:0.8rem; font-weight:700; }
+  .add-label { font-size:0.95rem; color:var(--gray-dark); font-weight:500; }
   .add-price { font-family:'Playfair Display',serif; font-size:1.1rem; color:var(--gold); font-weight:700; white-space:nowrap; }
-  .additional-from { font-size:0.78rem; font-style:italic; color:var(--gray-mid); margin-top:8px; padding-left:22px; }
+  .additional-from { font-size:0.86rem; font-style:italic; color:var(--gray-mid); margin-top:8px; padding-left:22px; }
 
+
+
+  .qty-wrap { display:flex; align-items:center; gap:12px; }
+  .qty-input { width:64px; padding:9px 8px; text-align:center; font-family:'Montserrat',sans-serif; font-size:1rem; font-weight:600; color:var(--navy); background:var(--bg-main); border:1px solid var(--gold); border-radius:0; -webkit-appearance:none; -moz-appearance:textfield; outline:none; }
+  .qty-input:focus { background:#fff; box-shadow:0 0 0 2px rgba(184,150,90,0.35); }
+  .qty-row { cursor:default; }
 
   /* NEW: add-on groups, times, radios */
   .add-group-title { font-family:'Playfair Display',serif; font-weight:700; font-size:1rem; color:var(--navy); margin:26px 0 4px; padding-bottom:6px; border-bottom:1px solid var(--border); }
-  .add-group-note { font-size:0.76rem; font-style:italic; color:var(--gray-mid); margin:6px 0 10px; line-height:1.6; }
-  .add-time { font-size:0.75rem; font-weight:400; color:var(--gray-mid); }
-  .form-group label.radio-opt { display:flex; align-items:flex-start; gap:10px; text-transform:none; letter-spacing:0; font-weight:500; font-size:0.85rem; color:var(--gray-dark); cursor:pointer; line-height:1.5; }
+  .add-group-note { font-size:0.84rem; font-style:italic; color:var(--gray-mid); margin:6px 0 10px; line-height:1.6; }
+  .add-time { font-size:0.83rem; font-weight:500; color:var(--gray-mid); }
+  .form-group label.radio-opt { display:flex; align-items:flex-start; gap:10px; text-transform:none; letter-spacing:0; font-weight:500; font-size:0.94rem; color:var(--gray-dark); cursor:pointer; line-height:1.5; }
   .form-group label.radio-opt input { width:auto; padding:0; margin-top:3px; -webkit-appearance:radio; appearance:auto; accent-color:#B8965A; flex-shrink:0; }
-  .form-group label.radio-opt span { font-weight:400; color:var(--gray-mid); font-size:0.78rem; }
+  .form-group label.radio-opt span { font-weight:400; color:var(--gray-mid); font-size:0.86rem; }
+
+
+  /* 2027 PRICING: frequency legend + plan cards */
+  .freq-legend { display:grid; grid-template-columns:repeat(3,1fr); gap:8px; margin-bottom:18px; }
+  .freq-chip { background:var(--white); border-top:3px solid var(--border); padding:12px 14px; font-size:0.82rem; color:var(--gray-dark); line-height:1.5; }
+  .freq-chip.best { border-top-color:#E8504A; }
+  .freq-chip strong { display:block; font-family:'Playfair Display',serif; font-size:1.05rem; color:var(--navy); }
+  .freq-chip strong b { font-family:'Montserrat',sans-serif; font-size:0.82rem; font-weight:600; color:var(--gray-dark); }
+  .freq-chip em.tag-best { color:#E8504A; font-weight:800; font-size:0.76rem; }
+  .freq-chip em { display:inline-block; margin-top:4px; font-style:normal; font-size:0.69rem; font-weight:700; letter-spacing:0.12em; text-transform:uppercase; color:var(--gold); }
+  .plan-card { background:var(--white); padding:12px 14px; margin-bottom:2px; }
+  .plan-config { font-weight:600; font-size:0.95rem; color:var(--gray-dark); line-height:1.5; }
+  .plan-config.alt { color:var(--gray-mid); font-weight:500; }
+  .plan-sqft { font-size:0.82rem; color:var(--gray-mid); margin-top:3px; }
+  .plan-cells { display:grid; grid-template-columns:repeat(3,1fr); gap:6px; margin-top:12px; }
+  .plan-cell { font-family:'Montserrat',sans-serif; background:var(--bg-main); border:1px solid var(--border); padding:10px 6px; cursor:pointer; text-align:center; transition:all 0.2s; }
+  .plan-cell span { display:block; font-size:0.67rem; font-weight:700; letter-spacing:0.12em; text-transform:uppercase; color:var(--gray-mid); }
+  .plan-cell em.cell-freq { display:block; font-style:normal; font-size:0.69rem; font-weight:500; color:var(--gray-mid); line-height:1.3; margin-top:3px; }
+  .plan-cell strong { display:block; font-family:'Playfair Display',serif; font-size:1.15rem; color:var(--gold); margin-top:8px; }
+  .plan-cell:hover { border-color:var(--gold); }
+  .plan-cell.selected { background:var(--navy); border-color:var(--navy); }
+  .plan-cell.selected span { color:rgba(255,255,255,0.7); }
+  .plan-cell.selected em.cell-freq { color:rgba(255,255,255,0.7); }
+  .plan-cell.selected strong { color:#E8C983; }
+  @media(max-width:768px){ .freq-legend { grid-template-columns:1fr; } }
 
   /* FORM */
   .form-block { background:var(--white); padding:48px; margin-bottom:2px; }
@@ -145,8 +176,8 @@
   .form-grid { display:grid; grid-template-columns:1fr 1fr; gap:16px; }
   .form-group { display:flex; flex-direction:column; gap:8px; }
   .form-group.full { grid-column:1/-1; }
-  .form-group label { font-size:0.67rem; font-weight:700; letter-spacing:0.14em; text-transform:uppercase; color:var(--navy); }
-  .form-group input, .form-group textarea, .form-group select { background:var(--bg-main); border:1px solid var(--border); color:var(--gray-dark); font-family:'Montserrat',sans-serif; font-size:0.87rem; font-weight:500; padding:14px 16px; outline:none; transition:border-color 0.2s; -webkit-appearance:none; }
+  .form-group label { font-size:0.75rem; font-weight:700; letter-spacing:0.14em; text-transform:uppercase; color:var(--navy); }
+  .form-group input, .form-group textarea, .form-group select { background:var(--bg-main); border:1px solid var(--border); color:var(--gray-dark); font-family:'Montserrat',sans-serif; font-size:0.96rem; font-weight:500; padding:14px 16px; outline:none; transition:border-color 0.2s; -webkit-appearance:none; }
   .form-group input:focus, .form-group textarea:focus, .form-group select:focus { border-color:var(--gold); }
   .form-group input::placeholder, .form-group textarea::placeholder { color:var(--gray-light); }
   .form-group select option { background:var(--white); }
@@ -155,28 +186,28 @@
   /* PAYMENT */
   .payment-block { background:var(--bg-alt); padding:40px 48px; border-left:4px solid var(--gold); margin-bottom:2px; }
   .payment-title { font-family:'Playfair Display',serif; font-size:1.1rem; font-weight:700; color:var(--navy); margin-bottom:16px; }
-  .payment-info { font-size:0.85rem; color:var(--gray-dark); line-height:1.8; margin-bottom:24px; }
+  .payment-info { font-size:0.94rem; color:var(--gray-dark); line-height:1.8; margin-bottom:24px; }
   .terms-block { background:var(--white); padding:24px; margin-bottom:24px; }
-  .terms-title { font-size:0.72rem; font-weight:700; letter-spacing:0.15em; text-transform:uppercase; color:var(--navy); margin-bottom:12px; }
-  .terms-text { font-size:0.78rem; color:var(--gray-mid); line-height:1.8; }
+  .terms-title { font-size:0.8rem; font-weight:700; letter-spacing:0.15em; text-transform:uppercase; color:var(--navy); margin-bottom:12px; }
+  .terms-text { font-size:0.86rem; color:var(--gray-mid); line-height:1.8; }
   .terms-check { display:flex; align-items:flex-start; gap:12px; margin-top:16px; cursor:pointer; }
   .terms-check input { display:none; }
   .terms-box { width:18px; height:18px; flex-shrink:0; border:1px solid var(--gold); background:transparent; display:flex; align-items:center; justify-content:center; margin-top:2px; transition:background 0.2s; }
   .terms-check input:checked + .terms-box { background:var(--gold); }
-  .terms-check input:checked + .terms-box::after { content:'✓'; color:white; font-size:0.7rem; font-weight:700; }
-  .terms-label { font-size:0.8rem; color:var(--gray-dark); line-height:1.6; }
-  .btn-submit { display:block; width:100%; margin-top:32px; background:var(--navy); color:var(--white); font-family:'Montserrat',sans-serif; font-size:0.75rem; font-weight:700; letter-spacing:0.2em; text-transform:uppercase; padding:20px; border:none; cursor:pointer; transition:background 0.25s,transform 0.2s; }
+  .terms-check input:checked + .terms-box::after { content:'✓'; color:white; font-size:0.78rem; font-weight:700; }
+  .terms-label { font-size:0.89rem; color:var(--gray-dark); line-height:1.6; }
+  .btn-submit { display:block; width:100%; margin-top:32px; background:var(--navy); color:var(--white); font-family:'Montserrat',sans-serif; font-size:0.83rem; font-weight:700; letter-spacing:0.2em; text-transform:uppercase; padding:20px; border:none; cursor:pointer; transition:background 0.25s,transform 0.2s; }
   .btn-submit:hover { background:var(--gold); transform:translateY(-1px); }
-  .form-note { font-size:0.76rem; color:var(--gray-mid); margin-top:12px; text-align:center; }
+  .form-note { font-size:0.84rem; color:var(--gray-mid); margin-top:12px; text-align:center; }
   #form-success { display:none; text-align:center; padding:60px 0; }
 
   /* CONTACT */
   .contact-grid { display:grid; grid-template-columns:1fr 1fr; gap:80px; align-items:start; }
   .contact-item { display:flex; align-items:flex-start; gap:20px; padding:28px 0; border-bottom:1px solid var(--border); }
   .contact-icon { font-size:1.4rem; color:var(--gold); flex-shrink:0; margin-top:2px; }
-  .contact-label { font-size:0.63rem; font-weight:700; letter-spacing:0.18em; text-transform:uppercase; color:var(--gray-mid); margin-bottom:4px; }
-  .contact-value { font-size:0.93rem; font-weight:500; color:var(--gray-dark); }
-  .keeper-btn { display:inline-flex; align-items:center; gap:10px; background:var(--navy); color:var(--white); font-size:0.72rem; font-weight:700; letter-spacing:0.12em; text-transform:uppercase; padding:16px 32px; text-decoration:none; margin-top:32px; transition:background 0.2s; }
+  .contact-label { font-size:0.7rem; font-weight:700; letter-spacing:0.18em; text-transform:uppercase; color:var(--gray-mid); margin-bottom:4px; }
+  .contact-value { font-size:1.03rem; font-weight:500; color:var(--gray-dark); }
+  .keeper-btn { display:inline-flex; align-items:center; gap:10px; background:var(--navy); color:var(--white); font-size:0.8rem; font-weight:700; letter-spacing:0.12em; text-transform:uppercase; padding:16px 32px; text-decoration:none; margin-top:32px; transition:background 0.2s; }
   .keeper-btn:hover { background:var(--gold); }
 
   /* FOOTER */
@@ -184,19 +215,19 @@
   .footer-inner { max-width:1120px; margin:0 auto; position:relative; z-index:1; }
   .footer-top { display:grid; grid-template-columns:1fr 1fr 1fr; gap:48px; margin-bottom:48px; }
   .footer-logo { font-family:'Playfair Display',serif; font-size:1.5rem; font-weight:900; color:var(--white); margin-bottom:10px; }
-  .footer-tagline { font-size:0.68rem; letter-spacing:0.2em; text-transform:uppercase; color:rgba(255,255,255,0.4); margin-bottom:20px; }
-  .footer-desc { font-size:0.8rem; font-weight:500; color:rgba(255,255,255,0.5); line-height:1.8; }
-  .footer-col-title { font-size:0.68rem; font-weight:700; letter-spacing:0.18em; text-transform:uppercase; color:var(--gold); margin-bottom:16px; }
-  .footer-col p, .footer-col address { font-size:0.8rem; font-weight:500; color:rgba(255,255,255,0.5); line-height:1.9; font-style:normal; }
-  .footer-privacy { font-size:0.78rem; color:rgba(255,255,255,0.45); line-height:1.8; padding:24px 0; border-top:1px solid rgba(255,255,255,0.08); border-bottom:1px solid rgba(255,255,255,0.08); margin-bottom:24px; }
+  .footer-tagline { font-size:0.76rem; letter-spacing:0.2em; text-transform:uppercase; color:rgba(255,255,255,0.4); margin-bottom:20px; }
+  .footer-desc { font-size:0.89rem; font-weight:500; color:rgba(255,255,255,0.5); line-height:1.8; }
+  .footer-col-title { font-size:0.76rem; font-weight:700; letter-spacing:0.18em; text-transform:uppercase; color:var(--gold); margin-bottom:16px; }
+  .footer-col p, .footer-col address { font-size:0.89rem; font-weight:500; color:rgba(255,255,255,0.5); line-height:1.9; font-style:normal; }
+  .footer-privacy { font-size:0.86rem; color:rgba(255,255,255,0.45); line-height:1.8; padding:24px 0; border-top:1px solid rgba(255,255,255,0.08); border-bottom:1px solid rgba(255,255,255,0.08); margin-bottom:24px; }
   .footer-bottom { display:flex; justify-content:space-between; align-items:center; }
-  .footer-copy { font-size:0.7rem; color:rgba(255,255,255,0.25); }
+  .footer-copy { font-size:0.78rem; color:rgba(255,255,255,0.25); }
 
   /* RESPONSIVE */
   @media(max-width:768px){
     nav { padding:16px 20px; }
     .nav-links { display:none; }
-    section { padding:70px 20px; }
+    section { padding:54px 18px; }
     .hero { padding:100px 24px 60px; }
     .about-grid, .contact-grid, .footer-top { grid-template-columns:1fr; gap:40px; }
     .services-grid { grid-template-columns:1fr; }
@@ -279,12 +310,12 @@
         <p class="service-desc">Complete maintenance of all common areas and general organization of the property.</p>
         <div class="service-note">This is not a rushed clean. Standard Pro is professional care with attention to every detail — where each surface, each corner, and each space receives a meticulous, systematic treatment. We apply certified, high-quality products, formulated specifically for each type of surface and material, delivering superior results you will feel from the very first visit.</div>
         <ul class="service-list">
-          <li>Detailed cleaning of bathrooms <em style="font-size:0.82em;color:var(--gray-mid);">(cabinets and mirror cabinets on the outside only)</em></li>
-          <li>Cleaning and organization of kitchen <em style="font-size:0.82em;color:var(--gray-mid);">(external cleaning of appliances only)</em></li>
+          <li>Detailed cleaning of bathrooms: toilet, sink and shower or tub <em style="font-size:0.82em;color:var(--gray-mid);">(cabinets and mirror cabinets on the outside only)</em></li>
+          <li>Cleaning and organization of kitchen: microwave (inside and out), stovetop, countertops and island, and sink <em style="font-size:0.82em;color:var(--gray-mid);">(cabinets and large appliances, refrigerator and oven, on the outside only)</em></li>
           <li>Dishwasher loading and unloading <em style="font-size:0.82em;color:var(--gray-mid);">(hand-washing dishes available as an add-on)</em></li>
           <li>Organization and cleaning of bedrooms</li>
           <li>Organization and cleaning of living room and dining room</li>
-          <li>Dusting of all surfaces and baseboards</li>
+          <li>Dusting of all surfaces, baseboards, window frames and window sills</li>
           <li>Dusting of objects, lamps and light fixtures</li>
           <li>Mirror polishing</li>
           <li>Vacuuming and mopping all floors</li>
@@ -358,21 +389,26 @@
     </div>
 
     <div class="pricing-table active" id="tab-standard">
-      <div class="pricing-note">Standard Pro is not a rushed clean. Professional care with attention to every detail — certified, high-quality products selected for each surface and material.</div>
-      <div class="price-row" onclick="toggleCheck(this)"><div class="price-check"></div><div class="price-info"><div class="price-type">Studio Mini</div><div class="price-sqft">250 – 474 sq ft</div></div><div class="price-amt">$90</div></div>
-      <div class="price-row" onclick="toggleCheck(this)"><div class="price-check"></div><div class="price-info"><div class="price-type">1 Bedroom · 1 Bathroom</div><div class="price-sqft">475 – 700 sq ft</div></div><div class="price-amt">$100</div></div>
-      <div class="price-row" onclick="toggleCheck(this)"><div class="price-check"></div><div class="price-info"><div class="price-type">2 Bedrooms · 1 Bathroom / 1 Bedroom · 2 Bathrooms</div><div class="price-sqft">700 – 850 sq ft</div></div><div class="price-amt">$130</div></div>
-      <div class="price-row" onclick="toggleCheck(this)"><div class="price-check"></div><div class="price-info"><div class="price-type">2 Bedrooms · 2 Bathrooms / 3 Bedrooms · 1 Bathroom</div><div class="price-sqft">850 – 1,000 sq ft</div></div><div class="price-amt">$165</div></div>
-      <div class="price-row" onclick="toggleCheck(this)"><div class="price-check"></div><div class="price-info"><div class="price-type">3 Bedrooms · 2 Bathrooms</div><div class="price-sqft">1,000 – 1,250 sq ft</div></div><div class="price-amt">$200</div></div>
-      <div class="price-row" onclick="toggleCheck(this)"><div class="price-check"></div><div class="price-info"><div class="price-type">3 Bedrooms · 3 Bathrooms / 4 Bedrooms · 1 Bathroom</div><div class="price-sqft">1,000 – 1,250 sq ft</div></div><div class="price-amt">$230</div></div>
-      <div class="price-row" onclick="toggleCheck(this)"><div class="price-check"></div><div class="price-info"><div class="price-type">4 Bedrooms · 2 Bathrooms</div><div class="price-sqft">1,250 – 1,500 sq ft</div></div><div class="price-amt">$265</div></div>
-      <div class="price-row" onclick="toggleCheck(this)"><div class="price-check"></div><div class="price-info"><div class="price-type">4 Bedrooms · 3 Bathrooms</div><div class="price-sqft">1,500 – 1,750 sq ft</div></div><div class="price-amt">$300</div></div>
-      <div class="price-row" onclick="toggleCheck(this)"><div class="price-check"></div><div class="price-info"><div class="price-type">4 Bedrooms · 4 Bathrooms / 5 Bedrooms · 2 Bathrooms</div><div class="price-sqft">1,750 – 2,000 sq ft</div></div><div class="price-amt">$330</div></div>
-      <div class="price-row" onclick="toggleCheck(this)"><div class="price-check"></div><div class="price-info"><div class="price-type">5 Bedrooms · 3 Bathrooms</div><div class="price-sqft">2,000 – 2,500 sq ft</div></div><div class="price-amt">$385</div></div>
-      <div class="price-row" onclick="toggleCheck(this)"><div class="price-check"></div><div class="price-info"><div class="price-type">5 Bedrooms · 4 Bathrooms</div><div class="price-sqft">2,000 – 2,500 sq ft</div></div><div class="price-amt">$440</div></div>
-      <div class="price-row" onclick="toggleCheck(this)"><div class="price-check"></div><div class="price-info"><div class="price-type">5 Bedrooms · 5 Bathrooms</div><div class="price-sqft">2,500 – 3,000 sq ft</div></div><div class="price-amt">$495</div></div>
-      <p class="additional-from">* Includes loading and unloading your dishwasher. Bathroom cabinets and mirror cabinets are cleaned on the outside only (inside available as an add-on). Interior windows are an add-on.</p>
-      <div class="pricing-footer">If your home's size or description is not listed in this table, please send us the detailed information about your property through our chat. We will provide you with a <strong>completely free quote</strong>.<br><br><a href="#contact">💬 Message us on Keeper Chat</a></div>
+      <div class="freq-legend">
+        <div class="freq-chip best"><strong>Recurring <b>(every 1 – 4 weeks)</b></strong><em class="tag-best">Our best rate</em></div>
+        <div class="freq-chip"><strong>Regular <b>(every 5 – 10 weeks)</b></strong><em>Great value &amp; well balanced</em></div>
+        <div class="freq-chip"><strong>Occasional <b>(every 3 months or more)</b></strong><em>No commitment</em></div>
+      </div>
+      <div class="pricing-note">Standard Pro is not a rushed clean. Professional care with attention to every detail — certified, high-quality products selected for each surface and material. Tap the price that matches your home and how often you would like service. Choosing a frequency is only a scheduling preference; no subscription or contract is required.</div>
+      <div class="plan-card"><div class="plan-info"><div class="plan-config">Mini Studio</div><div class="plan-sqft">250 – 440 sq ft</div></div><div class="plan-cells"><button type="button" class="plan-cell" data-plan="0" data-freq="0" onclick="pickPlan(this)"><span>Recurring</span><em class="cell-freq">(every 1 – 4 weeks)</em><strong>$90</strong></button><button type="button" class="plan-cell" data-plan="0" data-freq="1" onclick="pickPlan(this)"><span>Regular</span><em class="cell-freq">(every 5 – 10 weeks)</em><strong>$115</strong></button><button type="button" class="plan-cell" data-plan="0" data-freq="2" onclick="pickPlan(this)"><span>Occasional</span><em class="cell-freq">(every 3 months or more)</em><strong>$135</strong></button></div></div>
+      <div class="plan-card"><div class="plan-info"><div class="plan-config">1 Bedroom · 1 Bathroom</div><div class="plan-sqft">450 – 640 sq ft</div></div><div class="plan-cells"><button type="button" class="plan-cell" data-plan="1" data-freq="0" onclick="pickPlan(this)"><span>Recurring</span><em class="cell-freq">(every 1 – 4 weeks)</em><strong>$100</strong></button><button type="button" class="plan-cell" data-plan="1" data-freq="1" onclick="pickPlan(this)"><span>Regular</span><em class="cell-freq">(every 5 – 10 weeks)</em><strong>$125</strong></button><button type="button" class="plan-cell" data-plan="1" data-freq="2" onclick="pickPlan(this)"><span>Occasional</span><em class="cell-freq">(every 3 months or more)</em><strong>$150</strong></button></div></div>
+      <div class="plan-card"><div class="plan-info"><div class="plan-config">2 Bedrooms · 1 Bathroom</div><div class="plan-config alt">/ 1 Bedroom · 1 Office · 1 Bathroom</div><div class="plan-sqft">650 – 790 sq ft</div></div><div class="plan-cells"><button type="button" class="plan-cell" data-plan="2" data-freq="0" onclick="pickPlan(this)"><span>Recurring</span><em class="cell-freq">(every 1 – 4 weeks)</em><strong>$132</strong></button><button type="button" class="plan-cell" data-plan="2" data-freq="1" onclick="pickPlan(this)"><span>Regular</span><em class="cell-freq">(every 5 – 10 weeks)</em><strong>$165</strong></button><button type="button" class="plan-cell" data-plan="2" data-freq="2" onclick="pickPlan(this)"><span>Occasional</span><em class="cell-freq">(every 3 months or more)</em><strong>$200</strong></button></div></div>
+      <div class="plan-card"><div class="plan-info"><div class="plan-config">2 Bedrooms · 2 Bathrooms</div><div class="plan-config alt">/ 3 Bedrooms · 1 Bathroom</div><div class="plan-sqft">800 – 890 sq ft</div></div><div class="plan-cells"><button type="button" class="plan-cell" data-plan="3" data-freq="0" onclick="pickPlan(this)"><span>Recurring</span><em class="cell-freq">(every 1 – 4 weeks)</em><strong>$165</strong></button><button type="button" class="plan-cell" data-plan="3" data-freq="1" onclick="pickPlan(this)"><span>Regular</span><em class="cell-freq">(every 5 – 10 weeks)</em><strong>$205</strong></button><button type="button" class="plan-cell" data-plan="3" data-freq="2" onclick="pickPlan(this)"><span>Occasional</span><em class="cell-freq">(every 3 months or more)</em><strong>$250</strong></button></div></div>
+      <div class="plan-card"><div class="plan-info"><div class="plan-config">3 Bedrooms · 2 Bathrooms</div><div class="plan-sqft">900 – 1,190 sq ft</div></div><div class="plan-cells"><button type="button" class="plan-cell" data-plan="4" data-freq="0" onclick="pickPlan(this)"><span>Recurring</span><em class="cell-freq">(every 1 – 4 weeks)</em><strong>$198</strong></button><button type="button" class="plan-cell" data-plan="4" data-freq="1" onclick="pickPlan(this)"><span>Regular</span><em class="cell-freq">(every 5 – 10 weeks)</em><strong>$250</strong></button><button type="button" class="plan-cell" data-plan="4" data-freq="2" onclick="pickPlan(this)"><span>Occasional</span><em class="cell-freq">(every 3 months or more)</em><strong>$295</strong></button></div></div>
+      <div class="plan-card"><div class="plan-info"><div class="plan-config">3 Bedrooms · 3 Bathrooms</div><div class="plan-config alt">/ 4 Bedrooms · 1 Bathroom</div></div><div class="plan-cells"><button type="button" class="plan-cell" data-plan="5" data-freq="0" onclick="pickPlan(this)"><span>Recurring</span><em class="cell-freq">(every 1 – 4 weeks)</em><strong>$231</strong></button><button type="button" class="plan-cell" data-plan="5" data-freq="1" onclick="pickPlan(this)"><span>Regular</span><em class="cell-freq">(every 5 – 10 weeks)</em><strong>$290</strong></button><button type="button" class="plan-cell" data-plan="5" data-freq="2" onclick="pickPlan(this)"><span>Occasional</span><em class="cell-freq">(every 3 months or more)</em><strong>$345</strong></button></div></div>
+      <div class="plan-card"><div class="plan-info"><div class="plan-config">4 Bedrooms · 2 Bathrooms</div></div><div class="plan-cells"><button type="button" class="plan-cell" data-plan="6" data-freq="0" onclick="pickPlan(this)"><span>Recurring</span><em class="cell-freq">(every 1 – 4 weeks)</em><strong>$264</strong></button><button type="button" class="plan-cell" data-plan="6" data-freq="1" onclick="pickPlan(this)"><span>Regular</span><em class="cell-freq">(every 5 – 10 weeks)</em><strong>$330</strong></button><button type="button" class="plan-cell" data-plan="6" data-freq="2" onclick="pickPlan(this)"><span>Occasional</span><em class="cell-freq">(every 3 months or more)</em><strong>$395</strong></button></div></div>
+      <div class="plan-card"><div class="plan-info"><div class="plan-config">4 Bedrooms · 3 Bathrooms</div></div><div class="plan-cells"><button type="button" class="plan-cell" data-plan="7" data-freq="0" onclick="pickPlan(this)"><span>Recurring</span><em class="cell-freq">(every 1 – 4 weeks)</em><strong>$297</strong></button><button type="button" class="plan-cell" data-plan="7" data-freq="1" onclick="pickPlan(this)"><span>Regular</span><em class="cell-freq">(every 5 – 10 weeks)</em><strong>$370</strong></button><button type="button" class="plan-cell" data-plan="7" data-freq="2" onclick="pickPlan(this)"><span>Occasional</span><em class="cell-freq">(every 3 months or more)</em><strong>$445</strong></button></div></div>
+      <div class="plan-card"><div class="plan-info"><div class="plan-config">4 Bedrooms · 4 Bathrooms</div><div class="plan-config alt">/ 5 Bedrooms · 2 Bathrooms</div></div><div class="plan-cells"><button type="button" class="plan-cell" data-plan="8" data-freq="0" onclick="pickPlan(this)"><span>Recurring</span><em class="cell-freq">(every 1 – 4 weeks)</em><strong>$330</strong></button><button type="button" class="plan-cell" data-plan="8" data-freq="1" onclick="pickPlan(this)"><span>Regular</span><em class="cell-freq">(every 5 – 10 weeks)</em><strong>$415</strong></button><button type="button" class="plan-cell" data-plan="8" data-freq="2" onclick="pickPlan(this)"><span>Occasional</span><em class="cell-freq">(every 3 months or more)</em><strong>$495</strong></button></div></div>
+      <div class="plan-card"><div class="plan-info"><div class="plan-config">5 Bedrooms · 3 Bathrooms</div></div><div class="plan-cells"><button type="button" class="plan-cell" data-plan="9" data-freq="0" onclick="pickPlan(this)"><span>Recurring</span><em class="cell-freq">(every 1 – 4 weeks)</em><strong>$385</strong></button><button type="button" class="plan-cell" data-plan="9" data-freq="1" onclick="pickPlan(this)"><span>Regular</span><em class="cell-freq">(every 5 – 10 weeks)</em><strong>$480</strong></button><button type="button" class="plan-cell" data-plan="9" data-freq="2" onclick="pickPlan(this)"><span>Occasional</span><em class="cell-freq">(every 3 months or more)</em><strong>$580</strong></button></div></div>
+      <div class="plan-card"><div class="plan-info"><div class="plan-config">5 Bedrooms · 4 Bathrooms</div></div><div class="plan-cells"><button type="button" class="plan-cell" data-plan="10" data-freq="0" onclick="pickPlan(this)"><span>Recurring</span><em class="cell-freq">(every 1 – 4 weeks)</em><strong>$440</strong></button><button type="button" class="plan-cell" data-plan="10" data-freq="1" onclick="pickPlan(this)"><span>Regular</span><em class="cell-freq">(every 5 – 10 weeks)</em><strong>$550</strong></button><button type="button" class="plan-cell" data-plan="10" data-freq="2" onclick="pickPlan(this)"><span>Occasional</span><em class="cell-freq">(every 3 months or more)</em><strong>$660</strong></button></div></div>
+      <div class="plan-card"><div class="plan-info"><div class="plan-config">5 Bedrooms · 5 Bathrooms</div></div><div class="plan-cells"><button type="button" class="plan-cell" data-plan="11" data-freq="0" onclick="pickPlan(this)"><span>Recurring</span><em class="cell-freq">(every 1 – 4 weeks)</em><strong>$495</strong></button><button type="button" class="plan-cell" data-plan="11" data-freq="1" onclick="pickPlan(this)"><span>Regular</span><em class="cell-freq">(every 5 – 10 weeks)</em><strong>$620</strong></button><button type="button" class="plan-cell" data-plan="11" data-freq="2" onclick="pickPlan(this)"><span>Occasional</span><em class="cell-freq">(every 3 months or more)</em><strong>$745</strong></button></div></div>
+      <p class="additional-from">* An office, den or extra room counts as a bedroom.<br>* Cleaning supplies and equipment are included. If you prefer that we use your own products or equipment, we will gladly respect your preference.<br>* Includes loading and unloading your dishwasher. Bathroom cabinets and mirror cabinets are cleaned on the outside only (inside available as an add-on). Interior windows are an add-on. Large bathrooms (double sink, tub and shower): +$33 each.<br>* Interior cleaning of refrigerators, ovens and kitchen cabinets is available as an add-on. Homes with 6 or more bedrooms, duplexes, penthouses, terraces, multi-level homes and properties with special layouts are quoted individually based on size and scope.<br>* Prices are per visit and remain fixed throughout 2027. All prices in USD.</p>
+      <div class="pricing-footer">If your home's size or description is not listed here, please send us the detailed information about your property through our chat. We will provide you with a <strong>completely free quote</strong>.<br><br><a href="#contact">💬 Message us on Keeper Chat</a></div>
     </div>
 
     <div class="pricing-table" id="tab-moveinout">
@@ -386,12 +422,11 @@
 
     <div class="pricing-table" id="tab-adicionales">
       <div class="pricing-note">Deep cleaning add-ons, starting at $20. Add any of these to your Standard Pro cleaning and choose the size that matches your space. Times are approximate.</div>
-      <div class="add-group-title">Windows — interior, standard size</div>
-      <p class="add-group-note">Interior glass and frames. Not included in Standard Pro. More than 10 windows or glass walls: custom quote.</p>
+      <div class="add-group-title">Windows — interior</div>
+      <p class="add-group-note">Interior glass and frames. Not included in Standard Pro. Type how many of each. A small window is the typical Manhattan window (about 5 ft × 20 in, or a little larger). More than 10 windows or glass walls: custom quote.</p>
       <div class="additional-list">
-        <div class="additional-row" data-group="windows" onclick="toggleAdditional(this)"><div class="add-check"></div><span class="add-label">1 – 3 windows <span class="add-time">(~30 min)</span></span><span class="add-price">$20</span></div>
-        <div class="additional-row" data-group="windows" onclick="toggleAdditional(this)"><div class="add-check"></div><span class="add-label">4 – 6 windows <span class="add-time">(~1 hr)</span></span><span class="add-price">$35</span></div>
-        <div class="additional-row" data-group="windows" onclick="toggleAdditional(this)"><div class="add-check"></div><span class="add-label">7 – 10 windows <span class="add-time">(~1.5 hrs)</span></span><span class="add-price">$55</span></div>
+        <div class="additional-row qty-row" data-unit="10"><div class="add-check"></div><span class="add-label">Small window <span class="add-time">(each)</span></span><span class="qty-wrap"><input type="number" class="qty-input" min="0" max="30" step="1" inputmode="numeric" placeholder="0" aria-label="Number of small windows" oninput="qtyChange(this)"><span class="add-price">$10</span></span></div>
+        <div class="additional-row qty-row" data-unit="20"><div class="add-check"></div><span class="add-label">Large window <span class="add-time">(each)</span></span><span class="qty-wrap"><input type="number" class="qty-input" min="0" max="30" step="1" inputmode="numeric" placeholder="0" aria-label="Number of large windows" oninput="qtyChange(this)"><span class="add-price">$20</span></span></div>
       </div>
       <div class="add-group-title">Dishes</div>
       <p class="add-group-note">One load equals a full dishwasher. Also selectable in the booking form.</p>
@@ -412,23 +447,23 @@
       <div class="add-group-title">Kitchen drawers, cabinets &amp; shelving</div>
       <p class="add-group-note">Inside of drawers, cabinets and shelving. Does not include the oven or refrigerator.</p>
       <div class="additional-list">
-        <div class="additional-row" data-group="cabinets" onclick="toggleAdditional(this)"><div class="add-check"></div><span class="add-label">Studio mini kitchen <span class="add-time">(~1 hr)</span></span><span class="add-price">$35</span></div>
+        <div class="additional-row" data-group="cabinets" onclick="toggleAdditional(this)"><div class="add-check"></div><span class="add-label">Mini studio kitchen <span class="add-time">(~1 hr)</span></span><span class="add-price">$35</span></div>
         <div class="additional-row" data-group="cabinets" onclick="toggleAdditional(this)"><div class="add-check"></div><span class="add-label">Medium apartment kitchen <span class="add-time">(~1.5 hrs)</span></span><span class="add-price">$55</span></div>
         <div class="additional-row" data-group="cabinets" onclick="toggleAdditional(this)"><div class="add-check"></div><span class="add-label">Large apartment kitchen <span class="add-time">(~2 hrs)</span></span><span class="add-price">$70</span></div>
       </div>
       <div class="add-group-title">Bathroom deep cleaning</div>
-      <p class="add-group-note">Includes the interior of drawers, cabinets and storage niches.</p>
+      <p class="add-group-note">Includes the inside of drawers, cabinets, mirror cabinets and storage niches.</p>
       <div class="additional-list">
         <div class="additional-row" data-group="bath" onclick="toggleAdditional(this)"><div class="add-check"></div><span class="add-label">Small bathroom <span class="add-time">(~1 hr)</span></span><span class="add-price">$35</span></div>
         <div class="additional-row" data-group="bath" onclick="toggleAdditional(this)"><div class="add-check"></div><span class="add-label">Medium bathroom <span class="add-time">(~1.5 hrs)</span></span><span class="add-price">$55</span></div>
         <div class="additional-row" data-group="bath" onclick="toggleAdditional(this)"><div class="add-check"></div><span class="add-label">Large bathroom / Primary suite (double sink) <span class="add-time">(~2 hrs)</span></span><span class="add-price">$70</span></div>
       </div>
       <div class="add-group-title">Bedroom deep cleaning &amp; organization</div>
-      <p class="add-group-note">Folding and organizing clothes, organizing shoes, cleaning the dresser, nightstand and closet.</p>
+      <p class="add-group-note">Bed making, dusting, vacuuming and mopping, plus meticulous folding and organization of clothes, the inside of the closet and dresser, and organization of shoes.</p>
       <div class="additional-list">
-        <div class="additional-row" data-group="bed" onclick="toggleAdditional(this)"><div class="add-check"></div><span class="add-label">Studio mini <span class="add-time">(~1.5 hrs)</span></span><span class="add-price">$55</span></div>
-        <div class="additional-row" data-group="bed" onclick="toggleAdditional(this)"><div class="add-check"></div><span class="add-label">Medium bedroom <span class="add-time">(~2 hrs)</span></span><span class="add-price">$70</span></div>
-        <div class="additional-row" data-group="bed" onclick="toggleAdditional(this)"><div class="add-check"></div><span class="add-label">Large bedroom <span class="add-time">(~3 hrs)</span></span><span class="add-price">$105</span></div>
+        <div class="additional-row" data-group="bed" onclick="toggleAdditional(this)"><div class="add-check"></div><span class="add-label">Small closet <span class="add-time">(mini studio · ~1.5 hrs)</span></span><span class="add-price">$55</span></div>
+        <div class="additional-row" data-group="bed" onclick="toggleAdditional(this)"><div class="add-check"></div><span class="add-label">Single closet <span class="add-time">(one-person bedroom · ~2 hrs)</span></span><span class="add-price">$70</span></div>
+        <div class="additional-row" data-group="bed" onclick="toggleAdditional(this)"><div class="add-check"></div><span class="add-label">Double closet <span class="add-time">(couple's / master bedroom · ~3 hrs)</span></span><span class="add-price">$105</span></div>
       </div>
       <div class="add-group-title">Laundry</div>
       <p class="add-group-note">Washing and drying while we clean is included at no charge. This service covers folding and organizing.</p>
@@ -455,10 +490,15 @@
         <div class="form-section-title">01 — About Your Home</div>
         <div class="form-grid">
           <div class="form-group full">
+            <label>How often would you like us to clean? *</label>
+            <label class="radio-opt"><input type="radio" name="frequency" required data-f="0" value="Recurring (every 1-4 weeks)" onchange="applyFrequency()"/> Recurring <span>(every 1 – 4 weeks · our best rate)</span></label>
+            <label class="radio-opt"><input type="radio" name="frequency" data-f="1" value="Regular (every 5-10 weeks)" onchange="applyFrequency()"/> Regular <span>(every 5 – 10 weeks)</span></label>
+            <label class="radio-opt"><input type="radio" name="frequency" data-f="2" value="Occasional (every 3 months or more)" onchange="applyFrequency()"/> Occasional <span>(every 3 months or more)</span></label>
+          </div>
+          <div class="form-group full">
             <label>Kitchen — Do you have a dishwasher?</label>
             <label class="radio-opt"><input type="radio" name="dishwasher" value="Has dishwasher (loading/unloading included)" onchange="onDishwasherChange()"/> I have a dishwasher <span>(loading and unloading is included)</span></label>
             <label class="radio-opt"><input type="radio" name="dishwasher" value="No dishwasher - please hand-wash dishes (+$25 per load)" onchange="onDishwasherChange()"/> No dishwasher, and I need my dishes hand-washed <span>(+$25 per load)</span></label>
-            <label class="radio-opt"><input type="radio" name="dishwasher" value="No dishwasher - no dish washing needed" onchange="onDishwasherChange()"/> No dishwasher, and no dish washing needed</label>
           </div>
           <div class="form-group"><label>Property Size (sq ft)</label><input type="text" name="sqft" placeholder="e.g. 850"/></div>
           <div class="form-group"><label>Number of Bedrooms</label><input type="text" name="cuartos" placeholder="e.g. 2"/></div>
@@ -474,36 +514,36 @@
               <input type="number" name="fullBath" min="0" max="5" placeholder="0" style="width:100%;background:#F2F2F0;border:1px solid #DDDDD8;padding:10px;font-family:'Montserrat',sans-serif;font-size:0.85rem;text-align:center;"/>
             </div>
             <div>
-              <label style="font-size:0.68rem;color:var(--gray-mid);font-weight:600;display:block;margin-bottom:4px;">Primary</label>
-              <input type="number" name="primaryBath" min="0" max="5" placeholder="0" style="width:100%;background:#F2F2F0;border:1px solid #DDDDD8;padding:10px;font-family:'Montserrat',sans-serif;font-size:0.85rem;text-align:center;"/>
+              <label style="font-size:0.68rem;color:var(--gray-mid);font-weight:600;display:block;margin-bottom:4px;">Large</label>
+              <input type="number" name="largeBath" min="0" max="5" placeholder="0" oninput="calculateDeposit()" style="width:100%;background:#F2F2F0;border:1px solid #DDDDD8;padding:10px;font-family:'Montserrat',sans-serif;font-size:0.85rem;text-align:center;"/>
             </div>
           </div>
-          <p style="font-size:0.68rem;color:var(--gray-mid);margin-top:6px;">Half: toilet + sink only · Full: standard bathroom · Primary: large main bathroom</p>
+          <p style="font-size:0.68rem;color:var(--gray-mid);margin-top:6px;">Half: toilet + sink only · Full: standard bathroom · Large: oversized bathroom with double sink, tub and shower (+$33 each)</p>
         </div>
           <div class="form-group">
-            <label>Preferred Date</label>
-            <input type="date" name="fecha" id="fechaInput" style="width:100%;background:#F2F2F0;border:1px solid #DDDDD8;padding:12px 14px;font-family:'Montserrat',sans-serif;font-size:0.85rem;font-weight:500;color:#1B2A4A;outline:none;-webkit-appearance:none;"/>
+            <label>Preferred Date *</label>
+            <input type="date" name="fecha" id="fechaInput" required style="width:100%;background:#F2F2F0;border:1px solid #DDDDD8;padding:12px 14px;font-family:'Montserrat',sans-serif;font-size:0.85rem;font-weight:500;color:#1B2A4A;outline:none;-webkit-appearance:none;"/>
             <p id="dateWarning" style="display:none;font-size:0.72rem;color:#8A2A2A;margin-top:6px;">⚠️ We are not available on weekends or federal holidays. Please select a weekday.</p>
             <p style="font-size:0.7rem;color:var(--gray-mid);margin-top:6px;">Available Monday – Friday, excluding federal holidays.</p>
           </div>
           <div class="form-group">
-            <label>Preferred Time Slot</label>
-            <select name="horario">
+            <label>Preferred Time Slot *</label>
+            <select name="horario" required>
               <option value="">Select a time slot</option>
               <option value="Morning: 8:00 AM – 1:00 PM">Morning: 8:00 AM – 1:00 PM</option>
               <option value="Afternoon: 2:00 PM – 7:00 PM">Afternoon: 2:00 PM – 7:00 PM</option>
             </select>
           </div>
-          <div class="form-group full"><label>Full Address (include apartment number and ZIP code)</label><input type="text" name="direccion" placeholder="e.g. 123 W 57th St, Apt 4B, New York, NY 10019"/></div>
+          <div class="form-group full"><label>Full Address (include apartment number and ZIP code) *</label><input type="text" name="direccion" required placeholder="e.g. 123 W 57th St, Apt 4B, New York, NY 10019"/></div>
         </div>
       </div>
 
       <div class="form-block">
         <div class="form-section-title">02 — Your Contact Information</div>
         <div class="form-grid">
-          <div class="form-group"><label>Full Name</label><input type="text" name="nombre" placeholder="Your full name"/></div>
-          <div class="form-group"><label>Phone Number</label><input type="tel" name="telefono" placeholder="+1 (___) ___-____"/></div>
-          <div class="form-group full"><label>Email Address</label><input type="email" name="email" placeholder="you@email.com"/></div>
+          <div class="form-group"><label>Full Name *</label><input type="text" name="nombre" required placeholder="Your full name"/></div>
+          <div class="form-group"><label>Phone Number *</label><input type="tel" name="telefono" required placeholder="+1 (___) ___-____"/></div>
+          <div class="form-group full"><label>Email Address *</label><input type="email" name="email" required placeholder="you@email.com"/></div>
           <div class="form-group full"><label>Client Notes (optional)</label><textarea name="notas" placeholder="Any special details we should know?"></textarea></div>
           <div class="form-group full">
             <label>Who referred you to us? <span style="font-weight:400;color:var(--gray-mid);">(optional)</span></label>
@@ -522,23 +562,22 @@
         <div class="terms-block" style="margin-bottom:20px;">
           <div class="terms-title">Select Your Service to Calculate Deposit</div>
           <div style="display:flex;flex-direction:column;gap:10px;margin-top:16px;">
-            <select id="serviceSelect" onchange="calculateDeposit()" style="background:#F2F2F0;border:1px solid #DDDDD8;color:#3A3A3A;font-family:'Montserrat',sans-serif;font-size:0.87rem;font-weight:500;padding:14px 16px;outline:none;-webkit-appearance:none;">
-              <option value="">-- Select a service --</option>
-              <optgroup label="Standard Cleaning">
-                <option value="90">Studio Mini (250 – 474 sq ft) — $90</option>
-                <option value="100">1 Bedroom · 1 Bathroom (475 – 700 sq ft) — $100</option>
-                <option value="130">2 Bedrooms · 1 Bathroom or 1 Bedroom · 2 Bathrooms (700 – 850 sq ft) — $130</option>
-                <option value="165">2 Bedrooms · 2 Bathrooms or 3 Bedrooms · 1 Bathroom (850 – 1,000 sq ft) — $165</option>
-                <option value="200">3 Bedrooms · 2 Bathrooms (1,000 – 1,250 sq ft) — $200</option>
-                <option value="230">3 Bedrooms · 3 Bathrooms or 4 Bedrooms · 1 Bathroom (1,000 – 1,250 sq ft) — $230</option>
-                <option value="265">4 Bedrooms · 2 Bathrooms (1,250 – 1,500 sq ft) — $265</option>
-                <option value="300">4 Bedrooms · 3 Bathrooms (1,500 – 1,750 sq ft) — $300</option>
-                <option value="330">4 Bedrooms · 4 Bathrooms or 5 Bedrooms · 2 Bathrooms (1,750 – 2,000 sq ft) — $330</option>
-                <option value="385">5 Bedrooms · 3 Bathrooms (2,000 – 2,500 sq ft) — $385</option>
-                <option value="440">5 Bedrooms · 4 Bathrooms (2,000 – 2,500 sq ft) — $440</option>
-                <option value="495">5 Bedrooms · 5 Bathrooms (2,500 – 3,000 sq ft) — $495</option>
-              </optgroup>
+            <select id="serviceSelect" onchange="syncCells(); calculateDeposit()" style="background:#F2F2F0;border:1px solid #DDDDD8;color:#3A3A3A;font-family:'Montserrat',sans-serif;font-size:0.87rem;font-weight:500;padding:14px 16px;outline:none;-webkit-appearance:none;">
+              <option value="">-- Select your home size --</option>
+                <option value="" data-label="Mini Studio" data-prices="90|115|135">Mini Studio (250 – 440 sq ft)</option>
+                <option value="" data-label="1 Bedroom · 1 Bathroom" data-prices="100|125|150">1 Bedroom · 1 Bathroom (450 – 640 sq ft)</option>
+                <option value="" data-label="2 Bedrooms · 1 Bathroom / 1 Bedroom · 1 Office · 1 Bathroom" data-prices="132|165|200">2 Bedrooms · 1 Bathroom / 1 Bedroom · 1 Office · 1 Bathroom (650 – 790 sq ft)</option>
+                <option value="" data-label="2 Bedrooms · 2 Bathrooms / 3 Bedrooms · 1 Bathroom" data-prices="165|205|250">2 Bedrooms · 2 Bathrooms / 3 Bedrooms · 1 Bathroom (800 – 890 sq ft)</option>
+                <option value="" data-label="3 Bedrooms · 2 Bathrooms" data-prices="198|250|295">3 Bedrooms · 2 Bathrooms (900 – 1,190 sq ft)</option>
+                <option value="" data-label="3 Bedrooms · 3 Bathrooms / 4 Bedrooms · 1 Bathroom" data-prices="231|290|345">3 Bedrooms · 3 Bathrooms / 4 Bedrooms · 1 Bathroom</option>
+                <option value="" data-label="4 Bedrooms · 2 Bathrooms" data-prices="264|330|395">4 Bedrooms · 2 Bathrooms</option>
+                <option value="" data-label="4 Bedrooms · 3 Bathrooms" data-prices="297|370|445">4 Bedrooms · 3 Bathrooms</option>
+                <option value="" data-label="4 Bedrooms · 4 Bathrooms / 5 Bedrooms · 2 Bathrooms" data-prices="330|415|495">4 Bedrooms · 4 Bathrooms / 5 Bedrooms · 2 Bathrooms</option>
+                <option value="" data-label="5 Bedrooms · 3 Bathrooms" data-prices="385|480|580">5 Bedrooms · 3 Bathrooms</option>
+                <option value="" data-label="5 Bedrooms · 4 Bathrooms" data-prices="440|550|660">5 Bedrooms · 4 Bathrooms</option>
+                <option value="" data-label="5 Bedrooms · 5 Bathrooms" data-prices="495|620|745">5 Bedrooms · 5 Bathrooms</option>
             </select>
+            <p style="font-size:0.74rem;color:var(--gray-mid);font-style:italic;margin-top:6px;">Your price depends on how often you would like service. Choose your frequency in section 01.</p>
             <p style="font-size:0.74rem;color:var(--gray-mid);font-style:italic;margin-top:6px;">Move-In / Move-Out, post-construction and event cleaning are quoted individually. We will send you your quote and deposit amount.</p>
 
             <!-- DEPOSIT SUMMARY -->
@@ -551,6 +590,7 @@
                 <span style="color:rgba(255,255,255,0.7);font-size:0.82rem;font-weight:500;">Deposit Required (20%):</span>
                 <span id="depositAmt" style="color:#B8965A;font-family:'Playfair Display',serif;font-size:1.4rem;font-weight:700;"></span>
               </div>
+              <p id="surchargeNote" style="display:none;color:rgba(255,255,255,0.75);font-size:0.74rem;margin-top:12px;"></p>
               <p id="balanceNote" style="color:rgba(255,255,255,0.45);font-size:0.72rem;margin-top:12px;">Remaining balance due after service completion.</p>
             </div>
           </div>
@@ -735,7 +775,7 @@
       N&amp;E Cleaning Service is committed to protecting the personal information of our clients. Data collected through this site is used exclusively to manage bookings and deliver our services. We do not share personal information with third parties.
     </div>
     <div class="footer-bottom">
-      <div class="footer-copy">© 2026 N&amp;E Cleaning Service LLC · All rights reserved</div>
+      <div class="footer-copy">© 2027 N&amp;E Cleaning Service LLC · All rights reserved</div>
       <div class="footer-copy">317 29th Street, Union City, NJ 07087</div>
     </div>
   </div>
@@ -756,9 +796,22 @@
 
     // Sum selected add-ons (includes hand-washing dishes when selected)
     let additionalTotal = 0;
-    document.querySelectorAll('.additional-row.selected .add-price').forEach(el => {
+    document.querySelectorAll('.additional-row.selected:not(.qty-row) .add-price').forEach(el => {
       additionalTotal += parseFloat(el.textContent.replace(/[^0-9.]/g, '')) || 0;
     });
+    document.querySelectorAll('.qty-row').forEach(r => {
+      additionalTotal += qtyOf(r) * parseFloat(r.dataset.unit);
+    });
+
+    const largeInput = document.querySelector('input[name="largeBath"]');
+    const largeCount = largeInput ? (parseInt(largeInput.value, 10) || 0) : 0;
+    const largeCharge = largeCount * 33;
+    additionalTotal += largeCharge;
+    const sNote = document.getElementById('surchargeNote');
+    if (sNote) {
+      sNote.style.display = largeCount > 0 ? 'block' : 'none';
+      sNote.textContent = largeCount > 0 ? 'Includes +$' + largeCharge + ' for ' + largeCount + ' large bathroom' + (largeCount > 1 ? 's' : '') + '.' : '';
+    }
 
     const total = baseTotal + additionalTotal;
     const deposit = Math.round(total * 0.20);
@@ -776,6 +829,30 @@
     }
   }
 
+  function qtyOf(row) {
+    const i = row.querySelector('.qty-input');
+    const n = parseInt(i && i.value, 10);
+    return isNaN(n) || n < 0 ? 0 : Math.min(n, 99);
+  }
+
+  function qtyChange(inp) {
+    const row = inp.closest('.qty-row');
+    row.classList.toggle('selected', qtyOf(row) > 0);
+    calculateDeposit();
+  }
+
+  function addText() {
+    const out = [...document.querySelectorAll('.additional-row.selected')].map(r => {
+      const label = r.querySelector('.add-label').textContent.replace(/\s*\(each\)/, '').trim();
+      if (r.classList.contains('qty-row')) {
+        const q = qtyOf(r);
+        return q + ' × ' + label + ' ($' + (q * parseFloat(r.dataset.unit)) + ')';
+      }
+      return label;
+    });
+    return out.join(', ') || 'None';
+  }
+
   function onDishwasherChange() {
     const r = document.querySelector('input[name="dishwasher"]:checked');
     const row = document.querySelector('.additional-row[data-sync="dishes"]');
@@ -784,7 +861,7 @@
   }
 
   function bathText(get) {
-    return 'Half: ' + (get('halfBath') || 0) + ' · Full: ' + (get('fullBath') || 0) + ' · Primary: ' + (get('primaryBath') || 0);
+    return 'Half: ' + (get('halfBath') || 0) + ' · Full: ' + (get('fullBath') || 0) + ' · Large: ' + (get('largeBath') || 0);
   }
 
   function dishText() {
@@ -792,7 +869,54 @@
     return r ? r.value : 'Not specified';
   }
 
-    function selectPayment(method, el) {
+    function freqIndex() {
+    const r = document.querySelector('input[name="frequency"]:checked');
+    return r ? parseInt(r.dataset.f, 10) : -1;
+  }
+
+  function syncCells() {
+    const sel = document.getElementById('serviceSelect');
+    const f = freqIndex();
+    const idx = sel.selectedIndex - 1;
+    document.querySelectorAll('.plan-cell').forEach(c => {
+      const on = f >= 0 && idx >= 0 && parseInt(c.dataset.plan, 10) === idx && parseInt(c.dataset.freq, 10) === f;
+      c.classList.toggle('selected', on);
+    });
+  }
+
+  function applyFrequency() {
+    const f = freqIndex();
+    const sel = document.getElementById('serviceSelect');
+    Array.from(sel.options).forEach(o => {
+      if (o.dataset && o.dataset.prices) {
+        const p = o.dataset.prices.split('|');
+        o.value = f >= 0 ? p[f] : '';
+        o.textContent = o.dataset.label + (f >= 0 ? ' — $' + p[f] : '');
+      }
+    });
+    syncCells();
+    calculateDeposit();
+  }
+
+  function pickPlan(btn) {
+    const i = parseInt(btn.dataset.plan, 10);
+    const f = parseInt(btn.dataset.freq, 10);
+    document.querySelectorAll('input[name="frequency"]').forEach(r => { r.checked = (parseInt(r.dataset.f, 10) === f); });
+    document.getElementById('serviceSelect').selectedIndex = i + 1;
+    applyFrequency();
+  }
+
+  function selectedPlanText() {
+    const sel = document.getElementById('serviceSelect');
+    const o = sel.options[sel.selectedIndex];
+    const f = document.querySelector('input[name="frequency"]:checked');
+    if (!o || !o.dataset || !o.dataset.label) return 'Not selected';
+    return o.dataset.label + (f ? ' · ' + f.value : '') + (o.value ? ' · $' + o.value : '');
+  }
+
+  document.addEventListener('DOMContentLoaded', applyFrequency);
+
+  function selectPayment(method, el) {
     const zelleSection = document.getElementById('zelleSection');
     const cashSection = document.getElementById('cashSection');
     if (method === 'zelle') {
@@ -807,8 +931,8 @@
   function confirmBooking() {
     const f = document.getElementById('quoteForm');
     const get = n => { const el = f ? f.querySelector(`[name="${n}"]`) : null; return el ? el.value : ''; };
-    const selectedServices = [...document.querySelectorAll('.price-check.checked')].map(c => c.closest('.price-row').querySelector('.price-type').textContent).join(', ') || 'Not selected';
-    const selectedAdditional = [...document.querySelectorAll('.additional-row.selected')].map(r => r.querySelector('.add-label').textContent).join(', ') || 'None';
+    const selectedServices = selectedPlanText();
+    const selectedAdditional = addText();
     const body = `BOOKING CONFIRMATION — N&E CLEANING SERVICE\n\nCLIENT HAS CONFIRMED ZELLE PAYMENT WAS SENT\n\n--- SERVICE ---\n${selectedServices}\n\n--- ADDITIONAL SERVICES ---\n${selectedAdditional}\n\n--- PROPERTY ---\nSize: ${get('sqft')} sq ft\nBedrooms: ${get('cuartos')}\nBathrooms: ${bathText(get)}\nDishwasher: ${dishText()}\nAddress: ${get('direccion')}\nDate: ${get('fecha')}\nTime: ${get('horario')}\n\n--- CLIENT INFO ---\nName: ${get('nombre')}\nPhone: ${get('telefono')}\nEmail: ${get('email')}\n\nNotes: ${get('notas') || 'None'}`;
     window.location.href = `mailto:necleaningservice@yahoo.com?subject=Booking%20Confirmation%20-%20N%26E%20Cleaning&body=${encodeURIComponent(body)}`;
   }
@@ -822,7 +946,8 @@
       // 2026
       '2026-01-01', '2026-05-25', '2026-07-04', '2026-09-07', '2026-11-26', '2026-12-25',
       // 2027
-      '2027-01-01', '2027-05-31', '2027-07-04', '2027-09-06', '2027-11-25', '2027-12-25',
+      '2027-01-01', '2027-05-31', '2027-07-04', '2027-07-05', '2027-09-06', '2027-11-25', '2027-12-25',
+      // 2027-07-05: July 4 falls on a Sunday, so the holiday is observed on Monday
     ];
 
     // Set min date to today
@@ -887,8 +1012,8 @@
     e.preventDefault();
     const f = e.target;
     const get = n => { const el = f.querySelector(`[name="${n}"]`); return el ? el.value : ''; };
-    const selectedServices = [...document.querySelectorAll('.price-check.checked')].map(c => c.closest('.price-row').querySelector('.price-type').textContent).join(', ') || 'Not selected';
-    const selectedAdditional = [...document.querySelectorAll('.additional-row.selected')].map(r => r.querySelector('.add-label').textContent).join(', ') || 'None';
+    const selectedServices = selectedPlanText();
+    const selectedAdditional = addText();
     const body = `BOOKING REQUEST — N&E CLEANING SERVICE\n\n--- SELECTED SERVICE ---\n${selectedServices}\n\n--- ADDITIONAL SERVICES ---\n${selectedAdditional}\n\n--- PROPERTY DETAILS ---\nSize: ${get('sqft')} sq ft\nBedrooms: ${get('cuartos')}\nBathrooms: ${bathText(get)}\nDishwasher: ${dishText()}\nAddress: ${get('direccion')}\nPreferred Date: ${get('fecha')}\nTime Slot: ${get('horario')}\n\n--- CONTACT INFORMATION ---\nName: ${get('nombre')}\nPhone: ${get('telefono')}\nEmail: ${get('email')}\n\n--- CLIENT NOTES ---\n${get('notas') || 'None'}\n\n--- DEPOSIT ---\nA 20% deposit is required to confirm this booking.`;
     window.location.href = `mailto:necleaningservice@yahoo.com?subject=Booking%20Request%20-%20N%26E%20Cleaning%20Service&body=${encodeURIComponent(body)}`;
     f.style.display = 'none';
